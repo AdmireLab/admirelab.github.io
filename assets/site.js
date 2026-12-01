@@ -7,20 +7,25 @@
   const compact = window.matchMedia('(max-width: 800px)');
   const main = document.getElementById('content');
   const home = document.getElementById('home');
-  const facilitySidebar = document.getElementById('facilities-overview-sidebar');
+  const revealGrid = home.querySelector('.home-about-grid');
+  const revealCards = [...home.querySelectorAll('.home-about-card')];
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (revealGrid && revealCards.length && !reduceMotion.matches && 'IntersectionObserver' in window) {
+    revealGrid.classList.add('home-about-grid--reveal');
+    const revealObserver = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      }
+    }, { threshold: 0.14, rootMargin: '0px 0px -7% 0px' });
+    revealCards.forEach(card => revealObserver.observe(card));
+  }
   const homeAddress = window.location.pathname + window.location.search;
   const pageAddress = hash => homeAddress + (hash === '#top' ? '' : hash);
   for (const link of document.querySelectorAll('a[href="./"]')) link.setAttribute('href', homeAddress);
   const links = [...nav.querySelectorAll('a')];
   const sections = [...main.querySelectorAll(':scope > .section')];
-  document.querySelectorAll('#resources details').forEach(detail => {
-    detail.open = true;
-    const heading = detail.querySelector(':scope > summary');
-    if (heading) {
-      heading.tabIndex = -1;
-      heading.setAttribute('aria-disabled', 'true');
-    }
-  });
   const pages = new Map([['#top', home], ...sections.map(section => ['#' + section.id, section])]);
   const sectionAnchors = new Map(
     [...main.querySelectorAll('[data-section-anchor], [data-publication-anchor], [data-exchange-anchor], #papers [id]')].map(anchor => [
@@ -69,7 +74,6 @@
     const hash = pages.has(sectionHash) ? sectionHash : '#top';
     const page = pages.get(hash);
     for (const section of pages.values()) section.hidden = section !== page;
-    if (facilitySidebar) facilitySidebar.hidden = page.id !== 'resources';
     if (teamTab) activateTeamTab(teamTab);
     currentLink?.removeAttribute('aria-current');
     currentLink = links.find(link => (link.hash || '#top') === hash);
@@ -139,11 +143,32 @@
 
   const researchDetails = [...document.querySelectorAll('#directions .direction-details')];
   researchDetails.forEach(detail => {
-    detail.querySelector('summary').addEventListener('click', event => {
+    const summary = detail.querySelector('summary');
+    if (!summary) return;
+    summary.addEventListener('click', event => {
       event.preventDefault();
       const open = researchDetails.some(item => !item.open);
       researchDetails.forEach(item => { item.open = open; });
     });
+  });
+
+  const facilitiesDetails = [...document.querySelectorAll('#resources details')];
+  facilitiesDetails.forEach(detail => {
+    detail.open = true;
+    detail.addEventListener('click', event => {
+      if (event.target.closest('summary')) event.preventDefault();
+    }, true);
+    detail.addEventListener('keydown', event => {
+      if (event.target.closest('summary') && (event.key === ' ' || event.key === 'Enter')) event.preventDefault();
+    }, true);
+  });
+
+  const facilitiesNav = document.querySelector('.facilities-sidebar');
+  const facilitiesNavToggle = document.querySelector('.facility-nav-peek');
+  facilitiesNavToggle?.addEventListener('click', () => {
+    const open = facilitiesNav.dataset.open !== 'true';
+    facilitiesNav.dataset.open = String(open);
+    facilitiesNavToggle.setAttribute('aria-expanded', String(open));
   });
 
   function closeOnBackdrop(dialog) {
