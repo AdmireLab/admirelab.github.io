@@ -141,16 +141,77 @@
   new ResizeObserver(syncHeaderOffset).observe(header);
   syncHeaderOffset();
 
-  const researchDetails = [...document.querySelectorAll('#directions .direction-details')];
-  researchDetails.forEach(detail => {
-    const summary = detail.querySelector('summary');
-    if (!summary) return;
-    summary.addEventListener('click', event => {
-      event.preventDefault();
-      const open = researchDetails.some(item => !item.open);
-      researchDetails.forEach(item => { item.open = open; });
+  const directionCards = [...document.querySelectorAll('#lab .direction-card')];
+  if (directionCards.length) {
+    const dialog = document.createElement('dialog');
+    dialog.className = 'direction-modal';
+    dialog.setAttribute('aria-labelledby', 'direction-modal-title');
+    dialog.innerHTML = '<div class="direction-modal-panel"><button class="direction-modal-close" type="button" aria-label="Close">×</button><div class="direction-modal-content"></div></div>';
+    document.body.append(dialog);
+    const modalContent = dialog.querySelector('.direction-modal-content');
+    const modalClose = dialog.querySelector('.direction-modal-close');
+    let lastDirectionCard = null;
+
+    const closeDirectionModal = () => dialog.close();
+    modalClose.addEventListener('click', closeDirectionModal);
+    dialog.addEventListener('click', event => {
+      if (event.target === dialog) closeDirectionModal();
     });
-  });
+    dialog.addEventListener('close', () => {
+      modalContent.replaceChildren();
+      lastDirectionCard?.focus();
+      lastDirectionCard = null;
+    });
+
+    directionCards.forEach(card => {
+      const title = card.querySelector(':scope > h4');
+      const figure = card.querySelector(':scope > .direction-figure');
+      const summary = card.querySelector(':scope > .direction-summary');
+      const details = card.querySelector(':scope > .direction-details');
+      if (!title || !figure || !summary || !details) return;
+
+      const preview = document.createElement('div');
+      preview.className = 'direction-card-preview';
+      const image = figure.querySelector('img');
+      if (image) {
+        const thumbnail = image.cloneNode(true);
+        thumbnail.removeAttribute('loading');
+        preview.append(thumbnail);
+      }
+      const copy = document.createElement('div');
+      copy.className = 'direction-card-copy';
+      copy.append(title, summary);
+      preview.append(copy);
+      card.replaceChildren(preview);
+      card.tabIndex = 0;
+      card.setAttribute('role', 'button');
+      card.setAttribute('aria-haspopup', 'dialog');
+      card.setAttribute('aria-label', `View details: ${title.textContent.trim()}`);
+
+      const openDirectionModal = () => {
+        const heading = document.createElement('h2');
+        heading.id = 'direction-modal-title';
+        heading.textContent = title.textContent.trim();
+        const fullFigure = figure.cloneNode(true);
+        fullFigure.querySelector('.image-open')?.replaceWith(fullFigure.querySelector('img').cloneNode(true));
+        fullFigure.querySelector('img')?.removeAttribute('loading');
+        fullFigure.querySelector('figcaption')?.remove();
+        const fullDetails = details.cloneNode(true);
+        fullDetails.hidden = false;
+        fullDetails.querySelector('.direction-details-heading')?.remove();
+        modalContent.replaceChildren(heading, summary.cloneNode(true), fullFigure, ...[...fullDetails.children]);
+        lastDirectionCard = card;
+        dialog.showModal();
+        modalClose.focus();
+      };
+      card.addEventListener('click', openDirectionModal);
+      card.addEventListener('keydown', event => {
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        event.preventDefault();
+        openDirectionModal();
+      });
+    });
+  }
 
   const facilitiesDetails = [...document.querySelectorAll('#resources details')];
   facilitiesDetails.forEach(detail => {
