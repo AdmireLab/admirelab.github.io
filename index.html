@@ -29,20 +29,24 @@
 <meta content="ADMIRE Research Group | Beihang University" property="og:title"/>
 <meta content="The ADMIRE Research Group at Beihang University studies adaptive multi-agent systems across software, embodied intelligence and scientific discovery." property="og:description"/>
 <meta content="https://admirelab.github.io/" property="og:url"/>
-<meta content="https://admirelab.github.io/assets/images/banquet-2026-01.jpg" property="og:image"/>
-<meta content="1707" property="og:image:width"/>
-<meta content="1280" property="og:image:height"/>
-<meta content="ADMIRE group photo, January 2026" property="og:image:alt"/>
+<meta content="https://admirelab.github.io/assets/platforms/multi-agent-control.webp" property="og:image"/>
+<meta content="960" property="og:image:width"/>
+<meta content="540" property="og:image:height"/>
+<meta content="Multi-agent drone cooperation experiment" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ResearchOrganization", "name": "ADMIRE Research Group", "alternateName": ["ADMIRE", "Adaptive Distributed Multi-agent Intelligence via Recursive Evolution", "ADMIRE 课题组"], "url": "https://admirelab.github.io/", "logo": "https://admirelab.github.io/assets/icons/admire-mark-180.png", "description": "The ADMIRE Research Group at Beihang University studies adaptive multi-agent systems across software, embodied intelligence and scientific discovery.", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "Beihang University", "alternateName": "北京航空航天大学", "url": "https://ev.buaa.edu.cn/"}}</script>
-<link href="assets/site.css?v=20261120-wide-menu" rel="stylesheet"/>
-<link href="assets/facilities.css?v=20261129-sidebar-nav" rel="stylesheet"/>
+<link href="assets/site.css?v=20261201-sleepy-bot-v3" rel="stylesheet"/>
+<link href="assets/facilities.css?v=20261201-facilities-demo-gap" rel="stylesheet"/>
 <link href="assets/facilities-research.css?v=20261120-facilities-only" rel="stylesheet"/>
-<script defer="" src="assets/i18n/catalog.js?v=20261120-facilities-only"></script>
-<script defer="" src="assets/facilities-i18n.js?v=20261120-facilities-only"></script>
+<script defer="" src="assets/i18n/catalog.js?v=20261201-robot-companion"></script>
+<script defer="" src="assets/facilities-i18n.js?v=20261201-facility-details"></script>
 <script defer="" src="assets/facilities-research-i18n.js?v=20261119-ppt"></script>
-<script defer="" src="assets/site.js?v=20261129-sidebar-nav"></script>
+<script defer="" src="assets/site.js?v=20261201-robot-companion"></script>
 <script defer="" src="assets/i18n.js?v=20261120-english-source"></script>
+<script defer="" src="assets/robot-companion.js?v=20261201-sleepy-bot-v3"></script>
 <script defer="" src="assets/project-demos.js?v=20261120-media"></script>
 </head>
 <body>
@@ -86,28 +90,51 @@
 <div class="site-layout">
 <nav aria-label="Page navigation" class="site-nav" id="site-nav" data-i18n-source="{&quot;aria-label&quot;:&quot;页面导航&quot;}">
 <ul>
-<li><a href="./" data-i18n-source="{&quot;text:0&quot;:&quot;课题组动态&quot;}">News</a></li>
-<li><a href="#lab" data-i18n-source="{&quot;text:0&quot;:&quot;课题组与依托平台&quot;}">About the Lab</a></li>
+<li><a href="#top" data-i18n-source="{&quot;text:0&quot;:&quot;首页&quot;}">Home</a></li>
+<li><a href="#lab" data-i18n-source="{&quot;text:0&quot;:&quot;关于&quot;}">About</a></li>
 <li><a href="#mentor" data-i18n-source="{&quot;text:0&quot;:&quot;团队成员&quot;}">People</a></li>
 <li><a href="#resources" data-i18n-source="{&quot;text:0&quot;:&quot;科研条件&quot;}">Facilities</a></li>
+<li><a href="#news" data-i18n-source="{&quot;text:0&quot;:&quot;课题组动态&quot;}">News</a></li>
 <li><a href="#exchanges" data-i18n-source="{&quot;text:0&quot;:&quot;国内外交流&quot;}">Academic Exchanges</a></li>
-</ul>
-<section aria-labelledby="embodied-facilities" class="facilities-overview" id="facilities-overview-sidebar" hidden><h3 data-i18n-source='{"text:0":"设施总览"}' data-section-anchor="" id="embodied-facilities" tabindex="-1">Facilities Overview</h3><nav aria-label="Facilities Overview" class="facility-overview-nav" data-i18n-source='{"aria-label":"设施总览"}'><a class="facility-overview-link" href="#facility-spaces"><span data-i18n-skip="">01</span><strong data-i18n-source='{"text:0":"实验场地"}'>Experimental Spaces</strong><span aria-hidden="true">↓</span></a><a class="facility-overview-link" href="#facility-hardware"><span data-i18n-skip="">02</span><strong data-i18n-source='{"text:0":"机器人平台"}'>Robotic Platforms</strong><span aria-hidden="true">↓</span></a><a class="facility-overview-link" href="#facility-specialized"><span data-i18n-skip="">03</span><strong data-i18n-source='{"text:0":"专用实验设备"}'>Specialized Equipment</strong><span aria-hidden="true">↓</span></a><a class="facility-overview-link" href="#facility-computing"><span data-i18n-skip="">04</span><strong data-i18n-source='{"text:0":"计算与仿真"}'>Computing &amp; Simulation</strong><span aria-hidden="true">↓</span></a></nav></section>
 </ul>
 </nav>
 <main id="content" tabindex="-1">
 <div id="home">
 <section aria-labelledby="masthead-title" class="masthead">
-<h1 id="masthead-title" data-i18n-source="{&quot;text:0&quot;:&quot;ADMIRE 课题组&quot;}">ADMIRE Research Group</h1>
-<figure class="masthead-photo">
-<button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-title="ADMIRE group photo · 2026-01" type="button" data-i18n-source="{&quot;data-title&quot;:&quot;2026 年 1 月课题组合影&quot;}">
-<img alt="ADMIRE group photo · 2026-01" decoding="async" fetchpriority="high" height="1280" src="assets/images/banquet-2026-01.jpg" width="1707" data-i18n-source="{&quot;alt&quot;:&quot;2026 年 1 月课题组合影&quot;}"/>
-</button>
-<figcaption><span data-i18n-source="{&quot;text:0&quot;:&quot;团队合影&quot;}">Group photo</span> · <time datetime="2026-01" data-i18n-source="{&quot;text:0&quot;:&quot;2026 年 1 月&quot;}">January 2026</time></figcaption>
+<figure class="home-hero">
+<img alt="Humanoid robot in a research laboratory" decoding="async" fetchpriority="high" height="1707" src="assets/images/home-humanoid.webp" width="1280" data-i18n-source="{&quot;alt&quot;:&quot;人形机器人在实验室中的近景照片&quot;}"/>
+<div class="home-intro">
+<p class="home-eyebrow" data-i18n-source="{&quot;text:0&quot;:&quot;北京航空航天大学 · ADMIRE 课题组&quot;}">Beihang University · ADMIRE Research Group</p>
+<h1 id="masthead-title" data-i18n-source="{&quot;text:0&quot;:&quot;让智能体在复杂世界中协同演化。&quot;}">Building adaptive agents for a complex world.</h1>
+<p data-i18n-source="{&quot;text:0&quot;:&quot;我们研究自适应多智能体系统，探索智能体如何记忆、学习、推理、协作与持续演化，并将这些能力带入软件、具身系统与科学发现。&quot;}">We study adaptive multi-agent systems and how agents remember, learn, reason, collaborate and evolve across software, embodied systems and scientific discovery.</p>
+<a class="home-link" href="#lab" data-i18n-source="{&quot;text:0&quot;:&quot;了解课题组与研究方向&quot;}">Explore our research <span aria-hidden="true">→</span></a>
+</div>
+<figcaption data-i18n-source="{&quot;text:0&quot;:&quot;具身智能研究中的人形机器人平台。&quot;}">A humanoid research platform for embodied intelligence.</figcaption>
 </figure>
-<p data-i18n-source="{&quot;text:0&quot;:&quot;ADMIRE（Adaptive Distributed Multi-agent Intelligence via Recursive Evolution）是北京航空航天大学复杂关键软件环境全国重点实验室的研究团队。课题组负责人为 &quot;,&quot;text:2&quot;:&quot;。&quot;}">ADMIRE (Adaptive Distributed Multi-agent Intelligence via Recursive Evolution) is a research group at the State Key Laboratory of Complex and Critical Software Environment at Beihang University. The group is led by <a href="#wenjun-wu" data-i18n-source="{&quot;text:0&quot;:&quot;吴文峻教授&quot;}">Prof. Wenjun Wu</a>.</p>
-<p data-i18n-source="{&quot;text:0&quot;:&quot;我们研究复杂环境中的自适应多智能体系统，关注智能体如何记忆、学习、推理、协作和持续演化。研究涵盖用于智能体协作与受控递归自改进的软件基础设施、无人机与机器人的具身群体智能，以及理论、计算与实验智能体协作的科学发现。&quot;}">We study adaptive multi-agent systems in complex environments, focusing on how agents remember, learn, reason, collaborate and evolve. Our research covers software infrastructure for agent coordination and controlled recursive self-improvement, embodied swarm intelligence for drones and robots, and scientific discovery through collaboration among theory, computation and experiment agents.</p>
 </section>
+<section aria-labelledby="about-us-title" class="home-about">
+<header class="home-section-head"><p class="home-eyebrow" data-i18n-source="{&quot;text:0&quot;:&quot;关于我们&quot;}">About us</p><h2 id="about-us-title" data-i18n-source="{&quot;text:0&quot;:&quot;从智能体协作，到真实世界的发现。&quot;}">From agent collaboration to real-world discovery.</h2></header>
+<div class="home-about-grid">
+<article class="home-about-card"><img alt="Indoor multi-agent UAV cooperation experiment" loading="lazy" src="assets/platforms/multi-agent-control.webp"/><div class="home-about-copy"><span class="home-card-index">01</span><h3 data-i18n-source="{&quot;text:0&quot;:&quot;我们的关注&quot;}">Our focus</h3><p data-i18n-source="{&quot;text:0&quot;:&quot;面向复杂环境中的自适应智能体群体，研究记忆、学习、推理、协作与持续演化。&quot;}">Adaptive agent collectives: how memory, learning, reasoning and cooperation come together in complex environments.</p></div></article>
+<article class="home-about-card"><img alt="Air-ground embodied multi-agent system" loading="lazy" src="assets/platforms/air-ground-hybrid-clean.webp"/><div class="home-about-copy"><span class="home-card-index">02</span><h3 data-i18n-source="{&quot;text:0&quot;:&quot;我们的目标&quot;}">Our aim</h3><p data-i18n-source="{&quot;text:0&quot;:&quot;构建可信、可适应的群体智能，让协同决策从数字空间走向真实系统与科学研究。&quot;}">To build trustworthy, adaptive collective intelligence that connects digital systems, physical robots and scientific research.</p></div></article>
+<article class="home-about-card"><img alt="Multi-agent service composition architecture" loading="lazy" src="assets/images/architecture-service-composition.webp"/><div class="home-about-copy"><span class="home-card-index">03</span><h3 data-i18n-source="{&quot;text:0&quot;:&quot;我们的方法&quot;}">Our methods</h3><p data-i18n-source="{&quot;text:0&quot;:&quot;结合 Agentic Mesh 与受控递归自改进、无人机和机器人实测，以及理论、计算与实验协作。&quot;}">We connect Agentic Mesh and controlled self-improvement with real-world robot experiments and collaboration across theory, computation and experiment.</p></div></article>
+<article class="home-about-card home-about-card--team"><img alt="ADMIRE research group members" loading="lazy" src="assets/images/banquet-2026-01.jpg"/><div class="home-about-copy"><span class="home-card-index">04</span><h3 data-i18n-source="{&quot;text:0&quot;:&quot;我们的团队&quot;}">Our team</h3><p data-i18n-source="{&quot;text:0&quot;:&quot;我们汇聚不同研究背景的师生，以开放协作的方式探索智能体、软件与具身系统。&quot;}">We bring together students and researchers from diverse backgrounds to explore agents, software and embodied systems through collaboration.</p><a class="home-card-link" href="#mentor" data-i18n-source="{&quot;text:0&quot;:&quot;认识团队&quot;}">Meet the team →</a></div></article>
+<article class="home-about-card home-about-card--research"><img alt="Robot exploration research platform" loading="lazy" src="assets/platforms/robot-exploration.webp"/><div class="home-about-copy"><span class="home-card-index">05</span><h3 data-i18n-source="{&quot;text:0&quot;:&quot;我们的研究&quot;}">Our research</h3><p data-i18n-source="{&quot;text:0&quot;:&quot;研究覆盖软件空间、物理与具身空间和科学发现，面向复杂环境构建自适应智能体群体系统。&quot;}">Our work spans software, physical and embodied systems, and scientific discovery, building adaptive agent collectives for complex environments.</p><a class="home-card-link" href="#directions" data-i18n-source="{&quot;text:0&quot;:&quot;探索研究方向&quot;}">Explore research →</a></div></article>
+<article class="home-about-card home-about-card--publications"><img alt="ADMIRE research publication figure" loading="lazy" src="assets/images/paper-topoevo.png"/><div class="home-about-copy"><span class="home-card-index">06</span><h3 data-i18n-source="{&quot;text:0&quot;:&quot;学术成果&quot;}">Publications</h3><p data-i18n-source="{&quot;text:0&quot;:&quot;查看课题组在智能体、群体智能、软件工程与具身系统等方向发表的论文和研究成果。&quot;}">Explore our papers and research outputs in agents, collective intelligence, software engineering and embodied systems.</p><a class="home-card-link" href="#papers" data-i18n-source="{&quot;text:0&quot;:&quot;查看论文&quot;}">See publications →</a></div></article>
+</div>
+</section>
+<section aria-labelledby="latest-news-title" class="home-latest-news">
+<header class="home-section-head"><p class="home-eyebrow" data-i18n-source="{&quot;text:0&quot;:&quot;最新动态&quot;}">Latest news</p><h2 id="latest-news-title" data-i18n-source="{&quot;text:0&quot;:&quot;来自课题组的最新消息。&quot;}">The latest from ADMIRE.</h2></header>
+<div class="home-latest-grid">
+<article><a href="#news"><img alt="ADMIRE at IJCAI-ECAI 2026" loading="lazy" src="assets/images/exchanges/ijcai-2026-talk-preview.webp"/><time datetime="2026-08-15">August 2026</time><h3 data-i18n-source="{&quot;text:0&quot;:&quot;在 IJCAI-ECAI 2026 分享最新研究&quot;}">Sharing our work at IJCAI-ECAI 2026</h3></a></article>
+<article><a href="#news"><img alt="ADMIRE at ICWS 2026" loading="lazy" src="assets/images/exchanges/icws-2026-group-thumb.webp"/><time datetime="2026-07">July 2026</time><h3 data-i18n-source="{&quot;text:0&quot;:&quot;参与 ICWS 2026 学术交流&quot;}">Academic exchange at ICWS 2026</h3></a></article>
+<article><a href="#news"><img alt="ADMIRE at ICRA 2026" loading="lazy" src="assets/images/exchanges/icra-2026-group-thumb.webp"/><time datetime="2026-06">June 2026</time><h3 data-i18n-source="{&quot;text:0&quot;:&quot;在 ICRA 2026 展示机器人研究&quot;}">Presenting robotics research at ICRA 2026</h3></a></article>
+</div>
+<a class="home-card-link home-all-news" href="#news" data-i18n-source="{&quot;text:0&quot;:&quot;查看全部动态&quot;}">All news →</a>
+</section>
+</div>
+<section aria-labelledby="home-news-title" class="section" id="news" hidden>
+<div class="container">
 <div class="home-highlights">
 <section aria-labelledby="home-news-title">
 <h2 id="home-news-title" data-i18n-source="{&quot;text:0&quot;:&quot;课题组动态&quot;}">News</h2>
@@ -167,11 +194,12 @@
 </section>
 </div>
 </div>
-<section aria-labelledby="lab-title" class="section" id="lab">
+</section>
+<section aria-labelledby="lab-title" class="section" id="lab" hidden>
 <div class="container">
 <div class="section-head">
 <div>
-<h2 id="lab-title" data-i18n-source="{&quot;text:0&quot;:&quot;课题组与依托平台&quot;}">About the Lab</h2>
+<h2 id="lab-title" data-i18n-source="{&quot;text:0&quot;:&quot;关于&quot;}">About</h2>
 </div>
 <p class="lead" data-i18n-source="{&quot;text:0&quot;:&quot;ADMIRE 课题组依托北京航空航天大学复杂关键软件环境全国重点实验室开展研究。&quot;}">ADMIRE is based at Beihang University’s State Key Laboratory of Complex and Critical Software Environment.</p>
 </div>
@@ -191,8 +219,8 @@
 <figcaption data-i18n-source="{&quot;text:0&quot;:&quot;多智能体服务组合架构&quot;}">Multi-agent service composition architecture</figcaption>
 </figure>
 <p class="direction-summary" data-i18n-source="{&quot;text:0&quot;:&quot;以 Agentic Mesh 组织智能体协作，支持受控的递归自改进。&quot;}">Coordinate agents through Agentic Mesh and support controlled recursive self-improvement.</p>
-<details class="direction-details">
-<summary data-i18n-source="{&quot;text:0&quot;:&quot;研究要点&quot;}">Research details</summary>
+<div class="direction-details">
+<div class="direction-details-heading" data-i18n-source="{&quot;text:0&quot;:&quot;研究要点&quot;}">Research details</div>
 <div class="direction-body">
 <p class="direction-description" data-i18n-source="{&quot;text:0&quot;:&quot;为软件、具身与科学发现空间中的智能体与服务提供统一的运行与治理基座（Agentic Mesh），并以隔离实验、独立评测和渐进发布实现受控的递归自改进（RSI）。&quot;}">A unified runtime and governance foundation (Agentic Mesh) for agents and services across the software, embodied and scientific-discovery spaces, with controlled recursive self-improvement (RSI) through isolated experiments, independent evaluation and progressive release.</p>
 <ul class="direction-points">
@@ -206,7 +234,7 @@
 <span class="tag">RCA Agents</span>
 </div>
 </div>
-</details>
+</div>
 </article>
 <article class="direction-card">
 <h4><span data-i18n-source="{&quot;text:0&quot;:&quot;物理空间&quot;}">Physical Systems</span> <span class="direction-topic" data-i18n-source="{&quot;text:0&quot;:&quot;具身群体智能&quot;}">Embodied collective intelligence</span></h4>
@@ -217,8 +245,8 @@
 <figcaption data-i18n-source="{&quot;text:0&quot;:&quot;多智能体协同控制实验平台&quot;}">Multi-agent Cooperative Control Platform</figcaption>
 </figure>
 <p class="direction-summary" data-i18n-source="{&quot;text:0&quot;:&quot;研究无人机和机器人的协同控制、路径规划与实物验证。&quot;}">Study coordinated control, path planning and validation on physical drones and robots.</p>
-<details class="direction-details">
-<summary data-i18n-source="{&quot;text:0&quot;:&quot;研究要点&quot;}">Research details</summary>
+<div class="direction-details">
+<div class="direction-details-heading" data-i18n-source="{&quot;text:0&quot;:&quot;研究要点&quot;}">Research details</div>
 <div class="direction-body">
 <p class="direction-description" data-i18n-source="{&quot;text:0&quot;:&quot;面向无人机、机器人和无人系统，把大模型的高层认知与多智能体强化学习、物理先验、安全约束和真实环境反馈结合起来。&quot;}">For UAVs, robots and unmanned systems, we combine high-level LLM cognition with multi-agent reinforcement learning, physical priors, safety constraints and real-world feedback.</p>
 <ul class="direction-points">
@@ -232,7 +260,7 @@
 <span class="tag">Sim-to-Real</span>
 </div>
 </div>
-</details>
+</div>
 </article>
 <article class="direction-card">
 <h4><span data-i18n-source="{&quot;text:0&quot;:&quot;科学发现空间&quot;}">Scientific Discovery</span> <span class="direction-topic" data-i18n-skip="" lang="en" translate="no">Agentic Scientist</span></h4>
@@ -243,8 +271,8 @@
 <figcaption data-i18n-source="{&quot;text:0&quot;:&quot;RGP 符号回归框架&quot;}">RGP framework for symbolic regression</figcaption>
 </figure>
 <p class="direction-summary" data-i18n-source="{&quot;text:0&quot;:&quot;让理论、计算与实验智能体协作，支持科研自动化。&quot;}">Bring theory, computing and experiment agents together to support research automation.</p>
-<details class="direction-details">
-<summary data-i18n-source="{&quot;text:0&quot;:&quot;研究要点&quot;}">Research details</summary>
+<div class="direction-details">
+<div class="direction-details-heading" data-i18n-source="{&quot;text:0&quot;:&quot;研究要点&quot;}">Research details</div>
 <div class="direction-body">
 <p class="direction-description" data-i18n-source="{&quot;text:0&quot;:&quot;把科学问题转化为可验证的智能体工作流，让理论、计算、实验和反馈形成闭环，支撑科学计算、AI4Sci 与实验自动化。&quot;}">Scientific problems become verifiable agent workflows, connecting theory, computation, experiments and feedback for scientific computing, AI4Sci and laboratory automation.</p>
 <ul class="direction-points">
@@ -258,7 +286,7 @@
 <span class="tag">PDE Agents</span>
 </div>
 </div>
-</details>
+</div>
 </article>
 </div>
 </div>
@@ -288,7 +316,7 @@
 </div>
 </div>
 </section>
-<section class="section" id="mentor">
+<section class="section" id="mentor" hidden>
 <div class="container">
 <div class="section-head"><div><h2 data-i18n-source="{&quot;text:0&quot;:&quot;团队成员&quot;}">People</h2></div></div>
 <div aria-label="Team categories" class="team-tabs" role="tablist" data-i18n-source="{&quot;aria-label&quot;:&quot;团队成员分类&quot;}">
@@ -652,7 +680,7 @@ He has published in AAAI, NeurIPS, ICLR and IEEE TKDE." data-profile="true" data
 </section>
 </div>
 </section>
-<section class="section" id="papers">
+<section class="section" id="papers" hidden>
 <div class="container">
 <div class="section-head">
 <div>
@@ -2640,183 +2668,8 @@ He has published in AAAI, NeurIPS, ICLR and IEEE TKDE." data-profile="true" data
 </section>
 </div>
 </section>
-<section aria-labelledby="facilities-title" class="section facilities-refined" id="resources">
-<div class="container"><header class="section-head"><h2 data-i18n-source='{"text:0":"科研条件"}' data-section-anchor="" id="facilities-title" tabindex="-1">Facilities</h2><p data-i18n-source='{"text:0":"从场地、机器人、专用设备与仿真环境了解实验条件；北航平台与合作团队资源分别标注。"}'>Explore experimental spaces, robots, specialized equipment and simulation environments, with Beihang and collaborating-team resources identified separately.</p></header><section aria-labelledby="facility-spaces" class="facility-section facility-major facility-major--spaces"><h3 class="facility-major-title"><span class="facility-number" data-i18n-skip="">01</span><span data-i18n-source='{"text:0":"实验场地"}' data-section-anchor="" id="facility-spaces" tabindex="-1">Experimental Spaces</span></h3>
-<p class="facility-intro" data-i18n-source='{"text:0":"北航北京场地 100 m²，合作团队场地约 200 m²，分别用于室内沙盘与协同实验。动捕条件和已有外场试验记录作为实验支撑分别展示。"}'>The Beihang Beijing space covers 100 m²; collaborating-team space is approximately 200 m². Indoor sandbox and coordination experiments are supported by motion capture and documented field trials.</p>
-<div class="facility-photos facility-photos--spaces">
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"北航城市沙盘"}' data-title="Beihang urban sandbox" type="button"><img alt="Beihang urban sandbox" data-i18n-source='{"alt":"北航城市沙盘"}' decoding="async" height="720" loading="lazy" src="assets/facilities/beihang-sandbox.webp" width="960"/></button><figcaption data-i18n-source='{"text:0":"北航城市沙盘"}' data-section-anchor="" id="facility-beihang" tabindex="-1">Beihang urban sandbox<span class="facility-site-area" data-i18n-skip="">100 m²</span></figcaption></figure>
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"合作团队实验场地"}' data-title="Collaborating Team Experimental Space" type="button"><img alt="Collaborating Team Experimental Space" data-i18n-source='{"alt":"合作团队实验场地"}' decoding="async" height="720" loading="lazy" src="assets/facilities/partner-spaces.webp" width="960"/></button><figcaption data-i18n-source='{"text:0":"合作团队实验场地"}' data-section-anchor="" id="facility-partner" tabindex="-1">Collaborating Team Experimental Space<span class="facility-site-area" data-i18n-skip="">~200 m²</span></figcaption></figure>
-</div>
-<p data-i18n-source='{"text:0":"3 套动捕系统提供位置与姿态观测，支持轨迹测量、协同控制及虚实坐标映射。"}'>Three motion capture systems provide position and orientation measurements for trajectory observation, coordinated control and simulation-to-real coordinate mapping.</p>
-<details class="facility-background"><summary data-i18n-source='{"text:0":"更多场地实景"}'>More Space Photos</summary><div class="facility-photos facility-photos--spaces"><figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"实验沙盘场地"}' data-title="Sandbox test arena" type="button"><img alt="Sandbox test arena" data-i18n-source='{"alt":"实验沙盘场地"}' decoding="async" loading="lazy" src="assets/images/img36.webp"/></button><figcaption data-i18n-source='{"text:0":"实验场地"}'>Experimental Spaces</figcaption></figure><figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"运动捕捉设备"}' data-title="Motion capture equipment" type="button"><img alt="Motion capture equipment" data-i18n-source='{"alt":"运动捕捉设备"}' decoding="async" height="480" loading="lazy" src="assets/facilities/motion-capture.webp" width="640"/></button><figcaption data-i18n-source='{"text:0":"运动捕捉设备"}' data-section-anchor="" id="facility-motion" tabindex="-1">Motion capture equipment</figcaption></figure></div></details>
-<div class="facility-field"><h4><span data-i18n-source='{"text:0":"外场试验记录"}' data-section-anchor="" id="facility-field" tabindex="-1">Field Trial Records</span></h4><div class="facility-field-grid"><article class="demo-card platform-card" data-platform="field">
-<button aria-controls="lightbox" aria-haspopup="dialog" aria-label="View: UAV swarm deployment" class="platform-cover image-open" data-description="UAV swarm prepared for field trials" data-i18n-source='{"aria-label":"查看外场试验无人机集群部署照片","data-description":"外场试验中准备就位的无人机集群。","data-title":"空地异构集群外场试验平台 · 无人机集群部署"}' data-title="Heterogeneous Air–Ground Field Platform · UAV swarm deployment" type="button">
-<img alt="UAV swarm prepared for field trials" class="demo-poster" data-i18n-source='{"alt":"外场试验场地上排列就位的无人机集群"}' decoding="async" height="360" loading="lazy" src="assets/platforms/field-uav-deployment-clean.webp" width="640"/><span class="demo-duration" data-i18n-source='{"text:0":"4 张实景"}'>4 field photos</span>
-</button>
-<h4 data-i18n-source='{"text:0":"空地异构集群外场试验平台"}'>Heterogeneous Air–Ground Field Platform</h4><p data-i18n-source='{"text:0":"无人机集群部署、无人车实物与机群返场"}'>UAV deployment, ground vehicles and swarm return</p>
-<div aria-label="Field-trial photos" class="platform-stills" data-i18n-source='{"aria-label":"外场试验实物照片"}'>
-<button aria-controls="lightbox" aria-haspopup="dialog" aria-label="View: UAV ground array" class="image-open" data-description="Ground-level view of the UAV array and field-test site" data-i18n-source='{"aria-label":"查看无人机地面阵列照片","data-description":"地面视角下的无人机阵列与外场试验环境。","data-title":"空地异构集群外场试验平台 · 无人机地面阵列","title":"无人机地面阵列"}' data-title="Heterogeneous Air–Ground Field Platform · UAV ground array" title="UAV ground array" type="button"><img alt="UAV ground array" data-i18n-source='{"alt":"地面视角下的无人机阵列"}' decoding="async" height="360" loading="lazy" src="assets/platforms/field-uav-lineup-clean.webp" width="640"/></button>
-<button aria-controls="lightbox" aria-haspopup="dialog" aria-label="View: Cooperative ground-vehicle trials" class="image-open" data-description="Unmanned ground vehicles participating in cooperative field trials" data-i18n-source='{"aria-label":"查看无人车协同试验照片","data-description":"外场试验中参与协同任务的地面无人车。","data-title":"空地异构集群外场试验平台 · 无人车协同试验","title":"无人车协同试验"}' data-title="Heterogeneous Air–Ground Field Platform · Cooperative ground-vehicle trials" title="Cooperative ground-vehicle trials" type="button"><img alt="Cooperative ground-vehicle trials" data-i18n-source='{"alt":"外场试验中的多台地面无人车"}' decoding="async" height="360" loading="lazy" src="assets/platforms/field-ground-vehicles-clean.webp" width="640"/></button>
-<button aria-controls="lightbox" aria-haspopup="dialog" aria-label="View: Swarm landing and return" class="image-open" data-description="UAV swarm landing and returning after the experiment" data-i18n-source='{"aria-label":"查看机群降落返场照片","data-description":"试验结束后无人机集群降落、返回地面场地的画面。","data-title":"空地异构集群外场试验平台 · 机群降落返场","title":"机群降落返场"}' data-title="Heterogeneous Air–Ground Field Platform · Swarm landing and return" title="Swarm landing and return" type="button"><img alt="Swarm landing and return" data-i18n-source='{"alt":"无人机集群降落返场"}' decoding="async" height="360" loading="lazy" src="assets/platforms/field-uav-return-clean.webp" width="640"/></button>
-</div>
-</article></div></div></section><section aria-labelledby="facility-hardware" class="facility-section facility-major facility-major--platforms"><h3 class="facility-major-title"><span class="facility-number" data-i18n-skip="">02</span><span data-i18n-source='{"text:0":"机器人平台"}' data-section-anchor="" id="facility-hardware" tabindex="-1">Robotic Platforms</span></h3><p class="facility-intro" data-i18n-source='{"text:0":"无人机、地面移动与四足机器人、移动操作和双臂平台支持不同实验任务，详细型号与数量见清单。"}'>UAVs, ground and quadruped robots, mobile manipulators and dual-arm platforms support different experimental tasks; model and quantity details are in the inventory.</p><div class="facility-application-photos"><figure class="evidence-figure"><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"多智能体协同控制实验平台"}' data-title="Multi-agent Cooperative Control Platform" type="button"><img alt="Multi-agent Cooperative Control Platform" data-i18n-source='{"alt":"多智能体协同控制实验平台"}' decoding="async" height="540" loading="lazy" src="assets/platforms/multi-agent-control.webp" width="960"/></button><figcaption data-i18n-source='{"text:0":"多智能体协同控制实验平台"}'>Multi-agent Cooperative Control Platform</figcaption></figure><figure class="evidence-figure"><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"双臂操作：物体抓取与放置"}' data-title="Dual-arm manipulation: grasp and place" type="button"><img alt="Dual-arm manipulation: grasp and place" data-i18n-source='{"alt":"双臂操作：物体抓取与放置"}' decoding="async" height="540" loading="lazy" src="assets/platforms/dual-arm-manipulation.webp" width="960"/></button><figcaption data-i18n-source='{"text:0":"双臂操作：物体抓取与放置"}'>Dual-arm manipulation: grasp and place</figcaption></figure></div><details class="facility-inventory"><summary data-i18n-source='{"text:0":"型号、数量与资源范围"}'>Models, quantities &amp; resource scope</summary><div aria-labelledby="facility-robots" class="facility-subsection">
-<h4 data-i18n-source='{"text:0":"设备清单（包含合作资源）"}' data-section-anchor="" id="facility-robots" tabindex="-1">Equipment inventory (including collaborating resources)</h4><p class="facilities-note" data-i18n-source='{"text:0":"原清单合计 176 台/套，包含北航平台与合作团队资源，不代表课题组独立持有数量。"}'>The source inventory totals 176 units/systems across Beihang platforms and collaborating teams; it is not a count of resources independently owned by the group.</p>
-<h5 class="facility-category-title" data-i18n-source='{"text:0":"无人机 · 140 架"}' data-section-anchor="" id="facility-uavs" tabindex="-1">UAVs · 140 aircraft</h5>
-<div class="facility-photos">
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-title="AMOVLAB P230" type="button"><img alt="AMOVLAB P230" decoding="async" height="480" loading="lazy" src="assets/facilities/p230.webp" width="640"/></button><figcaption data-i18n-skip="">AMOVLAB P230</figcaption></figure>
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-title="Bitcraze Crazyflie" type="button"><img alt="Bitcraze Crazyflie" decoding="async" height="480" loading="lazy" src="assets/facilities/crazyflie.webp" width="640"/></button><figcaption data-i18n-skip="">Bitcraze Crazyflie</figcaption></figure>
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-title="Ryze Tello" type="button"><img alt="Ryze Tello" decoding="async" height="480" loading="lazy" src="assets/facilities/tello.webp" width="640"/></button><figcaption data-i18n-skip="">Ryze Tello</figcaption></figure>
-</div>
-<p class="meta" data-i18n-source='{"text:0":"上方为设备产品示意；实物实验见对应演示。"}'>Product illustrations above; physical experiments are shown in the related demonstrations.</p><div class="facility-table-wrap">
-<table class="facility-table">
-<thead><tr><th data-i18n-source='{"text:0":"平台"}' scope="col">Platform</th><th data-i18n-source='{"text:0":"数量"}' scope="col">Count</th><th data-i18n-source='{"text:0":"实验用途"}' scope="col">Experimental use</th></tr></thead>
-<tbody>
-<tr><th data-i18n-skip="" scope="row">AMOVLAB P230</th><td data-i18n-skip="">20</td><td data-i18n-source='{"text:0":"机载视觉导航、轨迹跟踪与多机控制"}'>Onboard visual navigation, trajectory tracking and multi-UAV control</td></tr>
-<tr><th data-i18n-skip="" scope="row">Bitcraze Crazyflie</th><td data-i18n-skip="">50</td><td data-i18n-source='{"text:0":"室内编队、轨迹与集群策略"}'>Indoor formations, trajectories and swarm policies</td></tr>
-<tr><th data-i18n-skip="" scope="row">Ryze Tello</th><td data-i18n-skip="">20</td><td data-i18n-source='{"text:0":"轻量视觉与飞行编程"}'>Lightweight vision and flight programming</td></tr>
-<tr><th data-i18n-source='{"text:0":"合作团队无人机（多型号）"}' scope="row">Collaborating team UAVs (multiple models)</th><td data-i18n-skip="">50</td><td data-i18n-source='{"text:0":"合作团队资源"}'>Collaborating team resources</td></tr>
-</tbody>
-</table>
-</div>
-<h5 class="facility-category-title" data-i18n-source='{"text:0":"地面移动巡检 · 21 台"}' data-section-anchor="" id="facility-ground" tabindex="-1">Ground Mobility &amp; Inspection · 21 robots</h5>
-<div class="facility-photos">
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-title="SCOUT MINI R&amp;D KIT" type="button"><img alt="SCOUT MINI R&amp;D KIT" decoding="async" height="480" loading="lazy" src="assets/facilities/scout-mini.webp" width="640"/></button><figcaption data-i18n-skip="">SCOUT MINI R&amp;D KIT</figcaption></figure>
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-title="LIMO" type="button"><img alt="LIMO" decoding="async" height="480" loading="lazy" src="assets/facilities/limo.webp" width="640"/></button><figcaption data-i18n-skip="">LIMO</figcaption></figure>
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-title="Unitree Go2 EDU" type="button"><img alt="Unitree Go2 EDU" decoding="async" height="480" loading="lazy" src="assets/facilities/go2.webp" width="640"/></button><figcaption data-i18n-skip="">Unitree Go2 EDU</figcaption></figure>
-</div>
-<p class="meta" data-i18n-source='{"text:0":"上方为设备产品示意；实物实验见对应演示。"}'>Product illustrations above; physical experiments are shown in the related demonstrations.</p><div class="facility-table-wrap">
-<table class="facility-table">
-<thead><tr><th data-i18n-source='{"text:0":"平台"}' scope="col">Platform</th><th data-i18n-source='{"text:0":"数量"}' scope="col">Count</th><th data-i18n-source='{"text:0":"实验用途"}' scope="col">Experimental use</th></tr></thead>
-<tbody>
-<tr><th data-i18n-skip="" scope="row">SCOUT</th><td data-i18n-skip="">3</td><td data-i18n-source='{"text:0":"导航与多车协同"}'>Navigation and multi-vehicle coordination</td></tr>
-<tr><th data-i18n-skip="" scope="row">SCOUT MINI R&amp;D KIT</th><td data-i18n-skip="">1</td><td data-i18n-source='{"text:0":"室内外导航与路径规划"}'>Indoor/outdoor navigation and path planning</td></tr>
-<tr><th data-i18n-skip="" scope="row">LIMO</th><td data-i18n-skip="">9</td><td data-i18n-source='{"text:0":"多车导航与沙盘任务"}'>Multi-robot navigation and sandbox tasks</td></tr>
-<tr><th data-i18n-skip="" scope="row">YUHESEN FW-mid</th><td data-i18n-skip="">3</td><td data-i18n-source='{"text:0":"横移与路径跟踪"}'>Lateral motion and path tracking</td></tr>
-<tr><th data-i18n-skip="" scope="row">Unitree Go2 EDU</th><td data-i18n-skip="">5</td><td data-i18n-source='{"text:0":"四足导航、巡检与车狗协同；北航 3 台、合作团队 2 台"}'>Quadruped navigation, inspection and vehicle–quadruped coordination; 3 at Beihang and 2 with the collaborating team</td></tr>
-</tbody>
-</table>
-</div>
-<h5 class="facility-category-title" data-i18n-source='{"text:0":"移动机械臂 · 15 套"}' data-section-anchor="" id="facility-manipulation" tabindex="-1">Mobile Manipulation · 15 systems</h5>
-<div class="facility-photos">
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-title="TRACER + PiPER" type="button"><img alt="TRACER + PiPER" decoding="async" height="480" loading="lazy" src="assets/facilities/tracer-piper.webp" width="640"/></button><figcaption data-i18n-skip="">TRACER + PiPER</figcaption></figure>
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-title="LIMO COBOT" type="button"><img alt="LIMO COBOT" decoding="async" height="480" loading="lazy" src="assets/facilities/limo-cobot.webp" width="640"/></button><figcaption data-i18n-skip="">LIMO COBOT</figcaption></figure>
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-title="COBOT MAGIC" type="button"><img alt="COBOT MAGIC" decoding="async" height="480" loading="lazy" src="assets/facilities/cobot-magic.webp" width="640"/></button><figcaption data-i18n-skip="">COBOT MAGIC</figcaption></figure>
-</div>
-<p class="meta" data-i18n-source='{"text:0":"上方为设备产品示意；实物实验见对应演示。"}'>Product illustrations above; physical experiments are shown in the related demonstrations.</p><div class="facility-table-wrap">
-<table class="facility-table">
-<thead><tr><th data-i18n-source='{"text:0":"平台"}' scope="col">Platform</th><th data-i18n-source='{"text:0":"数量"}' scope="col">Count</th><th data-i18n-source='{"text:0":"实验用途"}' scope="col">Experimental use</th></tr></thead>
-<tbody>
-<tr><th data-i18n-skip="" scope="row">SCOUT + Manipulator</th><td data-i18n-skip="">2</td><td data-i18n-source='{"text:0":"移动抓取与搬运"}'>Mobile grasping and transport</td></tr>
-<tr><th data-i18n-skip="" scope="row">TRACER + PiPER</th><td data-i18n-skip="">2</td><td data-i18n-source='{"text:0":"移动抓取与视觉导航操作"}'>Mobile grasping and visually guided navigation/manipulation</td></tr>
-<tr><th data-i18n-skip="" scope="row">LIMO COBOT</th><td data-i18n-skip="">10</td><td data-i18n-source='{"text:0":"抓放、转运与视觉示教；北航 5 套、合作团队 5 套"}'>Pick-and-place, transfer and visual demonstrations; 5 at Beihang and 5 with the collaborating team</td></tr>
-<tr><th data-i18n-skip="" scope="row">COBOT MAGIC</th><td data-i18n-skip="">1</td><td data-i18n-source='{"text:0":"双臂遥操作、示教采集与模仿学习"}'>Bimanual teleoperation, demonstration collection and imitation learning</td></tr>
-</tbody>
-</table>
-</div>
-</div></details><details class="facility-background"><summary data-i18n-source='{"text:0":"更多平台实景"}'>More Platform Photos</summary><div class="facility-photos facility-photos--existing"><figure class=""><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"无人机2"}' data-title="UAVs 2" type="button"><img alt="UAVs 2" data-i18n-source='{"alt":"无人机2"}' decoding="async" loading="lazy" src="assets/images/img35.webp"/></button><figcaption data-i18n-source='{"text:0":"无人机"}'>UAVs</figcaption></figure><figure class=""><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"实验机器人"}' data-title="Research robot" type="button"><img alt="Research robot" data-i18n-source='{"alt":"实验机器人"}' decoding="async" loading="lazy" src="assets/images/img37.webp"/></button><figcaption data-i18n-source='{"text:0":"机械臂"}'>Robotic Arms</figcaption></figure><figure class=""><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"机器狗"}' data-title="Quadruped Robots" type="button"><img alt="Quadruped Robots" data-i18n-source='{"alt":"机器狗"}' decoding="async" loading="lazy" src="assets/images/img38.webp"/></button><figcaption data-i18n-source='{"text:0":"机器狗"}'>Quadruped Robots</figcaption></figure><figure class=""><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"人形机器人"}' data-title="Humanoid Robots" type="button"><img alt="Humanoid Robots" data-i18n-source='{"alt":"人形机器人"}' decoding="async" loading="lazy" src="assets/images/img39.webp"/></button><figcaption data-i18n-source='{"text:0":"人形机器人"}'>Humanoid Robots</figcaption></figure></div></details><p class="context-links"><a data-i18n-source='{"text:0":"多智能体协同"}' href="#facility-video-coordination">Multi-Agent Coordination</a><a data-i18n-source='{"text:0":"机器人操作与自主运动"}' href="#facility-video-manipulation">Robot Manipulation &amp; Autonomous Motion</a></p><details class="facility-background facility-demos" data-section-anchor="" id="facility-demonstrations" tabindex="-1"><summary><span data-i18n-source='{"text:0":"平台与演示"}' data-section-anchor="" id="experimental-platforms" tabindex="-1">Platforms &amp; Demos</span></summary><div class="facility-video-group platform-theme"><h4 data-i18n-source='{"text:0":"多智能体协同"}' data-section-anchor="" id="facility-video-coordination" tabindex="-1">Multi-Agent Coordination</h4><p class="theme-intro" data-i18n-source='{"text:0":"围绕协作任务，展示仿真与实物联合验证、室内无人机编队以及城市沙盘中的空地实验。"}'>Experiments cover joint simulation and physical validation, indoor UAV formations, and air–ground tasks in an urban sandbox.</p><div class="demo-grid case-media-list"><article class="demo-card platform-card case-media-row" data-platform="hybrid">
-<button aria-controls="demo-dialog" aria-haspopup="dialog" aria-label="Play: Air–Ground Sim-to-Real Platform (3:53)" class="demo-trigger" data-demo-description="Combines 3D simulation, swarm-state visualization and indoor hardware for air–ground collaborative validation." data-demo-src="assets/videos/air-ground-hybrid.mp4?v=20261120-airground" data-demo-title="Air–Ground Sim-to-Real Platform" data-i18n-source='{"aria-label":"播放空地协同虚实融合验证平台视频，3 分 53 秒","data-demo-description":"融合三维仿真、集群状态可视化与室内实物场景，展示空地协同任务的虚实结合验证过程。","data-demo-title":"空地协同虚实融合验证平台"}' type="button">
-<img alt="3D simulation, swarm monitoring and physical testing" class="demo-poster" data-i18n-source='{"alt":"空地协同任务的三维仿真界面与室内实物场景"}' decoding="async" height="540" loading="lazy" src="assets/platforms/air-ground-hybrid-clean.webp" width="960"/>
-<span aria-hidden="true" class="demo-play"><img alt="" height="24" src="assets/icons/play.svg" width="24"/></span><span class="demo-duration">03:53</span>
-</button>
-<h5 data-i18n-source='{"text:0":"空地协同虚实融合验证平台"}'>Air–Ground Sim-to-Real Platform</h5><p data-i18n-source='{"text:0":"目标搜索、协同打击、空地护送三阶段任务，仿真集群与实物集群同步验证"}'>Three-phase mission (target search, coordinated strike, air-ground escort) verified on simulated and physical swarms in sync</p>
-<p class="context-links"><a data-i18n-source='{"text:0":"研究"}' href="#directions">Research</a><a data-i18n-source='{"text:0":"相关实验条件"}' href="#facility-spaces">Related facilities</a></p></article><article class="demo-card platform-card case-media-row" data-platform="control">
-<button aria-controls="demo-dialog" aria-haspopup="dialog" aria-label="Play: Multi-agent Cooperative Control Platform (1:43)" class="demo-trigger" data-demo-description="Multi-agent simulation and indoor UAV experiments including gathering and formation reconfiguration." data-demo-src="assets/videos/multi-agent-control.mp4?v=20261120-media" data-demo-title="Multi-agent Cooperative Control Platform" data-i18n-source='{"aria-label":"播放多智能体协同控制实验平台视频，1 分 43 秒","data-demo-description":"展示多智能体仿真环境、室内无人机编队与多机协同实验，包括集结、编队重构等任务。","data-demo-title":"多智能体协同控制实验平台"}' type="button">
-<img alt="Multi-agent simulation and indoor UAV formation experiments" class="demo-poster" data-i18n-source='{"alt":"多架无人机在室内实验场地开展编队协同实验"}' decoding="async" height="540" loading="lazy" src="assets/platforms/multi-agent-control.webp" width="960"/>
-<span aria-hidden="true" class="demo-play"><img alt="" height="24" src="assets/icons/play.svg" width="24"/></span><span class="demo-duration">01:43</span>
-</button>
-<h5 data-i18n-source='{"text:0":"多智能体协同控制实验平台"}'>Multi-agent Cooperative Control Platform</h5><p data-i18n-source='{"text:0":"多智能体仿真与室内无人机编队协同实验"}'>Multi-agent simulation and indoor UAV formation experiments</p>
-<p class="context-links"><a data-i18n-source='{"text:0":"研究"}' href="#directions">Research</a><a data-i18n-source='{"text:0":"相关实验条件"}' href="#facility-spaces">Related facilities</a></p></article><article class="demo-card platform-card case-media-row" data-platform="urban-sandbox">
-<button aria-controls="demo-dialog" aria-haspopup="dialog" aria-label="Play: Urban Sandbox Air-Ground Testbed (2:02)" class="demo-trigger" data-demo-description="An indoor urban sandbox with roads, buildings and model terrain demonstrates UAV flight and ground-vehicle operation, providing a physical environment for air-ground collaboration experiments." data-demo-src="assets/videos/urban-sandbox-air-ground.mp4?v=20261120-media" data-demo-title="Urban Sandbox Air-Ground Testbed" data-i18n-source='{"aria-label":"播放城市沙盘空地协同实验平台视频，2 分 2 秒","data-demo-description":"在包含道路、建筑与山地模型的室内城市沙盘中，展示无人机飞行与地面车辆运行，为空地协同任务提供实物实验环境。","data-demo-title":"城市沙盘空地协同实验平台"}' type="button">
-<img alt="UAVs, ground vehicles, roads and buildings in an indoor urban sandbox" class="demo-poster" data-i18n-source='{"alt":"室内城市沙盘中的无人机、地面车辆与道路建筑模型"}' decoding="async" height="272" loading="lazy" src="assets/platforms/urban-sandbox-air-ground.webp" width="480"/>
-<span aria-hidden="true" class="demo-play"><img alt="" height="24" src="assets/icons/play.svg" width="24"/></span><span class="demo-duration">02:02</span>
-</button>
-<h5 data-i18n-source='{"text:0":"城市沙盘空地协同实验平台"}'>Urban Sandbox Air-Ground Testbed</h5><p data-i18n-source='{"text:0":"城市道路与建筑沙盘中的无人机、地面车辆实验"}'>UAV and ground-vehicle experiments among model roads and buildings</p>
-<p class="context-links"><a data-i18n-source='{"text:0":"研究"}' href="#directions">Research</a><a data-i18n-source='{"text:0":"相关实验条件"}' href="#facility-spaces">Related facilities</a></p></article></div></div><div class="facility-video-group platform-theme"><h4 data-i18n-source='{"text:0":"导航与智能体无人机系统"}' data-section-anchor="" id="facility-video-navigation" tabindex="-1">Navigation &amp; Agentic UAV Systems</h4><p class="theme-intro" data-i18n-source='{"text:0":"AERIS、VoLN 与 AeroWeaver 分别研究运行时编排、纯视觉长程导航和无人机技能协同。"}'>AERIS, VoLN and AeroWeaver study runtime orchestration, vision-only long-horizon navigation and coordinated aerial skills, respectively.</p><div class="demo-grid case-media-list"><article class="demo-card case-media-row">
-<button aria-controls="demo-dialog" aria-haspopup="dialog" aria-label="Play: UAV Navigation &amp; Swarm Experiments (2:05)" class="demo-trigger" data-demo-description="AERIS: aerial-edge role-driven intelligence orchestrated by language models, with vision-language navigation and indoor multi-drone flights." data-demo-src="assets/videos/uav-navigation-swarm.mp4?v=20261120-media" data-demo-title="UAV Navigation &amp; Swarm Experiments" data-i18n-source='{"aria-label":"播放无人机导航与群体协同实验视频，2 分 5 秒","data-demo-description":"AERIS：由语言模型编排的空中边缘角色驱动智能，包含视觉语言导航与室内多机实飞片段。","data-demo-title":"无人机导航与群体协同实验"}' type="button">
-<img alt="UAV flight experiment in the indoor sandbox facility" class="demo-poster" data-i18n-source='{"alt":"无人机在室内沙盘场地进行飞行实验"}' decoding="async" height="540" loading="lazy" src="assets/open-source/uav-navigation-swarm-clean.webp" width="960"/>
-<span aria-hidden="true" class="demo-play"><img alt="" height="24" src="assets/icons/play.svg" width="24"/></span><span class="demo-duration">02:05</span>
-</button>
-<h5 data-i18n-skip="">AERIS</h5><p data-i18n-source='{"text:0":"为空中与边缘系统中的语言模型智能体分配角色，研究运行时的协作任务编排。"}'>Assigns roles to language-model agents across aerial and edge systems for runtime task coordination.</p>
-<p class="context-links"><a data-i18n-source='{"text:0":"查看论文条目"}' href="#paper-aeris">View publication</a><a data-i18n-source='{"text:0":"相关实验条件"}' href="#facility-uavs">Related facilities</a><span class="work-status" data-i18n-source='{"text:0":"预印本"}'>Preprint</span></p></article><article class="demo-card case-media-row">
-<button aria-controls="demo-dialog" aria-haspopup="dialog" aria-label="Play the VoLN-UAV simulation and real-flight demo, 14 seconds" class="demo-trigger" data-demo-description="Official VoLN-UAV demo: first-person long-horizon navigation in simulation, then real flight over an indoor city sandbox. Test-Unseen success rates are 7.4% / 4.5% / 1.8% (Easy / Normal / Hard), about 3× the strongest baseline; long-horizon navigation remains challenging." data-demo-src="assets/videos/voln-sim-real.mp4" data-demo-title="VoLN-UAV · Simulation and real flight" data-i18n-source='{"aria-label":"播放 VoLN-UAV 仿真与实飞演示，14 秒","data-demo-description":"VoLN-UAV 官方演示：先为仿真环境中的第一视角长程导航，再为室内城市沙盘实飞。未见场景测试集成功率 7.4% / 4.5% / 1.8%（易 / 中 / 难），约为最强基线的 3 倍，长程导航仍有较大挑战。","data-demo-title":"VoLN-UAV · 仿真与实飞"}' type="button">
-<img alt="VoLN-UAV real flight over an indoor city sandbox" class="demo-poster" data-i18n-source='{"alt":"VoLN-UAV 在室内城市沙盘中的实飞画面"}' decoding="async" height="540" loading="lazy" src="assets/open-source/voln-sim-real.webp" width="960"/>
-<span aria-hidden="true" class="demo-play"><img alt="" height="24" src="assets/icons/play.svg" width="24"/></span><span class="demo-duration">00:14</span>
-</button>
-<h5 data-i18n-skip="">VoLN · Vision-Only Long-Horizon Navigation</h5><p data-i18n-source='{"text:0":"以目标图像与可见线索研究无人机的纯视觉长程导航，包含仿真与实飞演示。"}'>Studies vision-only long-horizon UAV navigation using target images and visible cues, with simulation and real-flight demonstrations.</p>
-<p class="context-links"><a data-i18n-source='{"text:0":"查看论文条目"}' href="#paper-voln">View publication</a><a data-i18n-source='{"text:0":"项目主页"}' href="https://admire-ljb.github.io/VoLN-UAV/#demo" rel="noopener" target="_blank">Project website</a><span class="work-status" data-i18n-source='{"text:0":"预印本"}'>Preprint</span></p><details class="case-method"><summary data-i18n-source='{"text:0":"查看方法图"}'>View method figure</summary><figure class="evidence-figure"><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"VoLN 纯视觉长程导航框架"}' data-title="VoLN vision-only long-horizon navigation framework" type="button"><img alt="VoLN vision-only long-horizon navigation framework" data-i18n-source='{"alt":"VoLN 纯视觉长程导航框架"}' decoding="async" height="860" loading="lazy" src="assets/open-source/voln-overview.webp" width="1400"/></button><figcaption data-i18n-source='{"text:0":"VoLN 纯视觉长程导航框架"}'>VoLN vision-only long-horizon navigation framework</figcaption></figure></details></article><article class="demo-card case-media-row"><figure class="evidence-figure"><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"AeroWeaver 控制台界面"}' data-title="AeroWeaver console interface" type="button"><img alt="AeroWeaver console interface" data-i18n-source='{"alt":"AeroWeaver 控制台界面"}' decoding="async" height="720" loading="lazy" src="assets/open-source/aeroweaver-console.webp" width="1280"/></button><figcaption data-i18n-source='{"text:0":"AeroWeaver 控制台界面"}'>AeroWeaver console interface</figcaption></figure><h5 data-i18n-skip="">AeroWeaver</h5><p data-i18n-source='{"text:0":"将自然语言任务映射为无人机技能，并由分布式智能体协调执行与反馈。"}'>Maps natural-language tasks to aerial skills, with distributed agents coordinating execution and feedback.</p><p class="context-links"><a data-i18n-source='{"text:0":"查看论文条目"}' href="#paper-aeroweaver">View publication</a><a data-i18n-source='{"text:0":"研究"}' href="#directions">Research</a><span class="work-status" data-i18n-source='{"text:0":"预印本"}'>Preprint</span></p></article></div></div><div class="facility-video-group platform-theme"><h4 data-i18n-source='{"text:0":"机器人操作与自主运动"}' data-section-anchor="" id="facility-video-manipulation" tabindex="-1">Robot Manipulation &amp; Autonomous Motion</h4><p class="theme-intro" data-i18n-source='{"text:0":"四项演示对应双臂操作、协同导航、自主探索与四足控制，可在播放列表中逐项查看。"}'>Four demonstrations cover dual-arm manipulation, cooperative navigation, autonomous exploration and quadruped control; select each in the playlist.</p><div class="demo-grid case-media-list"><article class="demo-card platform-card case-media-row" data-platform="robotics">
-<button aria-controls="demo-dialog" aria-haspopup="dialog" aria-label="View: Embodied AI &amp; Robotics Platform · 4 demos" class="demo-trigger" data-demo-group="robotics" data-demo-title="Embodied AI &amp; Robotics Platform" data-i18n-source='{"aria-label":"查看具身智能与机器人实验平台，4 段实验视频","data-demo-title":"具身智能与机器人实验平台"}' type="button">
-<img alt="Dual-arm robot grasping and placing tabletop objects" class="demo-poster" data-i18n-source='{"alt":"双臂机器人在桌面场景中抓取和放置物体"}' decoding="async" height="540" loading="lazy" src="assets/platforms/dual-arm-manipulation.webp" width="960"/>
-<span aria-hidden="true" class="demo-play"><img alt="" height="24" src="assets/icons/play.svg" width="24"/></span><span class="demo-duration" data-i18n-source='{"text:0":"4 段演示"}'>4 demos</span>
-</button>
-<h5 data-i18n-source='{"text:0":"具身智能与机器人实验平台"}'>Embodied AI &amp; Robotics Platform</h5><p data-i18n-source='{"text:0":"双臂操作、协同导航、自主探索与四足运动控制"}'>Dual-arm manipulation, cooperative navigation, exploration and quadruped control</p>
-<p class="context-links"><a data-i18n-source='{"text:0":"研究"}' href="#directions">Research</a><a data-i18n-source='{"text:0":"相关实验条件"}' href="#facility-spaces">Related facilities</a></p></article></div></div></details></section><section aria-labelledby="facility-specialized" class="facility-section facility-major facility-major--equipment"><h3 class="facility-major-title"><span class="facility-number" data-i18n-skip="">03</span><span data-i18n-source='{"text:0":"专用实验设备"}' data-section-anchor="" id="facility-specialized" tabindex="-1">Specialized Equipment</span></h3><div class="facility-equipment-grid"><div aria-labelledby="facility-cockpit-title" class="facility-research facility-equipment-card" data-section-anchor="" id="facility-cockpit" tabindex="-1"><figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"CARLA 三屏智能座舱"}' data-title="CARLA three-screen cockpit" type="button"><img alt="CARLA three-screen cockpit" data-i18n-source='{"alt":"CARLA 三屏智能座舱"}' decoding="async" height="900" loading="lazy" src="assets/facilities/research/carla-cockpit.webp" width="1200"/></button><figcaption data-i18n-source='{"text:0":"CARLA 三屏智能座舱"}'>CARLA three-screen cockpit</figcaption></figure><details class="facility-equipment-details"><summary><h4 data-i18n-source='{"text:0":"智能座舱与多模态人因实验平台"}' data-section-anchor="" id="facility-cockpit-title" tabindex="-1">Intelligent Cockpit &amp; Multimodal Human Factors</h4></summary><div class="facility-equipment-body">
-
-<p class="facilities-note" data-i18n-source='{"text:0":"北工大平台，依托具身交互智能北京市重点实验室；以下设备单独展示，不计入上方机器人数量。"}'>BJUT platforms at the Beijing Key Laboratory of Embodied Interaction Intelligence. This equipment is presented separately and is not included in the robot inventory above.</p>
-<div class="facility-research-layout">
-
-<div>
-<p data-i18n-source='{"text:0":"以 CARLA 仿真器为核心，三屏呈现道路、环视与后视影像、仪表盘和任务界面，通过方向盘开展模拟驾驶实验。"}'>Built around CARLA, three screens display the road, surround and rear views, dashboard and task interface. A steering wheel supports simulated driving experiments.</p>
-<dl class="facility-specs">
-<dt data-i18n-source='{"text:0":"同步感知"}'>Synchronized sensing</dt><dd data-i18n-source='{"text:0":"摄像头、麦克风与脑电传感器同步记录视觉行为、语音交互和生理信号。"}'>Cameras, microphones and EEG sensors synchronously record visual behavior, speech interaction and physiological signals.</dd>
-<dt data-i18n-source='{"text:0":"舒适性研究"}'>Comfort research</dt><dd data-i18n-source='{"text:0":"融合面部表情与脑电特征，研究个性化驾驶风格匹配。"}'>Facial expressions and EEG features support research into personalized driving style matching.</dd>
-<dt data-i18n-source='{"text:0":"安全性研究"}'>Safety research</dt><dd data-i18n-source='{"text:0":"分析驾驶状态与脑区活动，研究注意力分散和疲劳驾驶提醒。"}'>Driving state and regional brain activity are analyzed to study distraction and fatigue alerts.</dd>
-</dl>
-</div>
-</div>
-</div></details></div><div aria-labelledby="facility-eeg-title" class="facility-research facility-equipment-card" data-section-anchor="" id="facility-eeg" tabindex="-1"><figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"脑电佩戴与采集场景"}' data-title="EEG headset and acquisition setup" type="button"><img alt="EEG headset and acquisition setup" data-i18n-source='{"alt":"脑电佩戴与采集场景"}' decoding="async" height="1200" loading="lazy" src="assets/facilities/research/openbci-eeg.webp" width="900"/></button><figcaption data-i18n-source='{"text:0":"脑电佩戴与采集场景"}'>EEG headset and acquisition setup</figcaption></figure><details class="facility-equipment-details"><summary><h4 data-i18n-source='{"text:0":"脑电采集与 OpenBCI 分析"}' data-section-anchor="" id="facility-eeg-title" tabindex="-1">EEG Acquisition &amp; OpenBCI Analysis</h4></summary><div class="facility-equipment-body">
-
-<div class="facility-research-layout">
-
-<div>
-<p data-i18n-source='{"text:0":"电极帽连接 OpenBCI Cyton 生物电放大器，经 USB 接收器将数字化信号无线传入 OpenBCI GUI，实时显示并按会话记录。"}'>An electrode cap connects to an OpenBCI Cyton biosignal amplifier. A USB receiver relays digitized signals wirelessly to OpenBCI GUI for live display and session recording.</p>
-<dl class="facility-specs">
-<dt data-i18n-source='{"text:0":"采集与互联"}'>Acquisition &amp; integration</dt><dd data-i18n-source='{"text:0":"支持 CSV、BDF+ 导出，以及 LSL、UDP、OSC 串流，便于后续分析与平台互联。"}'>CSV and BDF+ export and LSL, UDP and OSC streaming support further analysis and platform integration.</dd>
-<dt data-i18n-source='{"text:0":"状态可视化"}'>State visualization</dt><dd data-i18n-source='{"text:0":"专注与放松度评估、脑区拓扑活动热图。"}'>Focus and relaxation estimates, with topographic maps of brain activity.</dd>
-</dl>
-</div>
-</div>
-</div></details></div><div aria-labelledby="facility-gimbal-title" class="facility-research facility-equipment-card" data-section-anchor="" id="facility-gimbal" tabindex="-1"><figure class="evidence-figure"><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"三光吊舱与控制设备"}' data-title="Tri-optical gimbal and controls" type="button"><img alt="Tri-optical gimbal and controls" data-i18n-source='{"alt":"三光吊舱与控制设备"}' decoding="async" height="886" loading="lazy" src="assets/facilities/research/gimbal-hardware.webp" width="886"/></button><figcaption data-i18n-source='{"text:0":"三光吊舱与控制设备"}'>Tri-optical gimbal and controls</figcaption></figure><details class="facility-equipment-details"><summary><h4 data-i18n-source='{"text:0":"三光智能吊舱与输电线路巡检"}' data-section-anchor="" id="facility-gimbal-title" tabindex="-1">Tri-Optical Gimbal &amp; Power Line Inspection</h4></summary><div class="facility-equipment-body"><p data-i18n-source='{"text:0":"三光吊舱与传感设备用于机载感知和稳定成像研究；算法、巡检平台与演示集中在系统案例中。"}'>The tri-optical gimbal and sensors support airborne perception and stable-imaging research. Algorithms, the inspection platform and demonstrations are grouped in the system case study.</p><p class="context-links"><a data-i18n-source='{"text:0":"智能感知与巡检"}' href="#facility-video-gimbal">Intelligent Inspection</a></p></div></details></div></div><details class="facility-background facility-demos"><summary data-i18n-source='{"text:0":"智能感知与巡检"}'>Intelligent Inspection</summary><div aria-labelledby="facility-video-gimbal" class="facility-video-group facility-gimbal-demos platform-theme">
-<h4 data-i18n-source='{"text:0":"智能感知与巡检"}' data-section-anchor="" id="facility-video-gimbal" tabindex="-1">Intelligent Inspection</h4><div aria-labelledby="inspection-gimbal-title" class="facility-research" data-section-anchor="" id="inspection-case" tabindex="-1">
-<h4 data-i18n-source='{"text:0":"三光智能吊舱与输电线路巡检"}' data-section-anchor="" id="inspection-gimbal-title" tabindex="-1">Tri-Optical Gimbal &amp; Power Line Inspection</h4>
-<p data-i18n-source='{"text:0":"依托国家电网总部科技项目，研制面向双飞翼垂直起降无人机的智能吊舱，开展机载 AI 边缘识别与高速巡航稳定成像。"}'>A State Grid headquarters research project supports an intelligent gimbal for a dual-flying-wing VTOL UAV, combining onboard AI edge recognition with stable imaging during high-speed cruise.</p>
-<div class="facility-photos facility-research-photos">
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"三光吊舱与控制设备"}' data-title="Tri-optical gimbal and controls" type="button"><img alt="Tri-optical gimbal and controls" data-i18n-source='{"alt":"三光吊舱与控制设备"}' decoding="async" height="900" loading="lazy" src="assets/facilities/research/gimbal-hardware.webp" width="1200"/></button><figcaption data-i18n-source='{"text:0":"三光吊舱与控制设备"}'>Tri-optical gimbal and controls</figcaption></figure>
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"2025 长春航空展搭载展示"}' data-title="Integrated UAV exhibit, 2025 Changchun Air Show" type="button"><img alt="Integrated UAV exhibit, 2025 Changchun Air Show" data-i18n-source='{"alt":"2025 长春航空展搭载展示"}' decoding="async" height="800" loading="lazy" src="assets/facilities/research/gimbal-airshow.webp" width="1200"/></button><figcaption data-i18n-source='{"text:0":"2025 长春航空展搭载展示"}'>Integrated UAV exhibit, 2025 Changchun Air Show</figcaption></figure>
-</div>
-<dl class="facility-specs">
-<dt data-i18n-source='{"text:0":"融合识别"}'>Fusion recognition</dt><dd data-i18n-source='{"text:0":"可见光与红外特征匹配，结合四阶段数据增强和递归注意力头边缘识别算法。"}'>Visible-light and infrared feature matching combines four-stage data augmentation with an edge recognition algorithm using a recursive attention head.</dd>
-<dt data-i18n-source='{"text:0":"稳定成像"}'>Stable imaging</dt><dd data-i18n-source='{"text:0":"机载前端 AI 边缘处理与 AI 伺服控制，支持高速巡航下的线路巡检拍摄。"}'>Onboard AI edge processing and AI servo control support power line imaging during high-speed cruise.</dd>
-<dt data-i18n-source='{"text:0":"检测与分析"}'>Detection &amp; analysis</dt><dd data-i18n-source='{"text:0":"数字孪生平台展示缺陷检测结果、统计与空间位置，接入讯飞星火大模型生成检测报告并提供对话问答。"}'>A digital twin platform displays defects, statistics and spatial locations. The iFLYTEK Spark language model generates inspection reports and supports conversational queries.</dd>
-</dl>
-<details class="facility-background"><summary data-i18n-source='{"text:0":"算法与工程成果"}'>Algorithms &amp; Engineering Results</summary>
-<p data-i18n-source='{"text:0":"吊舱搭载合作单位双飞翼无人机亮相 2025 年长春航空展。"}'>The gimbal was exhibited on a collaborating organization’s dual-flying-wing UAV at the 2025 Changchun Air Show.</p>
-<div class="facility-photos facility-research-photos">
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"四阶段数据增强与融合识别流程"}' data-title="Four-stage augmentation and fusion recognition" type="button"><img alt="Four-stage augmentation and fusion recognition" data-i18n-source='{"alt":"四阶段数据增强与融合识别流程"}' decoding="async" height="700" loading="lazy" src="assets/facilities/research/gimbal-algorithm.webp" width="1200"/></button><figcaption data-i18n-source='{"text:0":"四阶段数据增强与融合识别流程"}'>Four-stage augmentation and fusion recognition</figcaption></figure>
-<figure><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"可见光与红外特征匹配"}' data-title="Visible-light and infrared feature matching" type="button"><img alt="Visible-light and infrared feature matching" data-i18n-source='{"alt":"可见光与红外特征匹配"}' decoding="async" height="650" loading="lazy" src="assets/facilities/research/gimbal-matching.webp" width="1200"/></button><figcaption data-i18n-source='{"text:0":"可见光与红外特征匹配"}'>Visible-light and infrared feature matching</figcaption></figure>
-</div>
-</details>
-</div>
-<div class="demo-grid">
-<article class="demo-card"><button aria-controls="demo-dialog" aria-haspopup="dialog" aria-label="Gimbal stabilization" class="demo-trigger facility-motion-trigger" data-demo-description="Animated demonstration of the gimbal hardware and stabilization." data-demo-src="assets/videos/gimbal-stabilization.mp4?v=20261120-media" data-demo-title="Gimbal stabilization" data-i18n-source='{"aria-label":"吊舱稳定控制","data-demo-description":"吊舱硬件与稳定控制动态展示。","data-demo-title":"吊舱稳定控制"}' type="button"><img alt="Gimbal stabilization" class="demo-poster" data-i18n-source='{"alt":"吊舱稳定控制"}' decoding="async" height="533" loading="lazy" src="assets/facilities/research/gimbal-stabilization-poster.webp" width="400"/><span aria-hidden="true" class="demo-play"><img alt="" height="24" src="assets/icons/play.svg" width="24"/></span><span class="demo-duration" data-i18n-skip="">00:44</span></button><h5 data-i18n-source='{"text:0":"吊舱稳定控制"}'>Gimbal stabilization</h5><p data-i18n-source='{"text:0":"吊舱硬件与稳定控制动态展示。"}'>Animated demonstration of the gimbal hardware and stabilization.</p></article>
-<article class="demo-card"><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open facility-motion-trigger" data-description="Visible-light and infrared footage with object detection during flight." data-i18n-source='{"data-description":"巡航拍摄中的可见光、红外画面与目标检测。","data-title":"可见光与红外巡检"}' data-src="assets/facilities/research/line-inspection.webp" data-title="Visible-light and infrared inspection" type="button"><img alt="Visible-light and infrared inspection" class="demo-poster" data-i18n-source='{"alt":"可见光与红外巡检"}' decoding="async" height="450" loading="lazy" src="assets/facilities/research/line-inspection-poster.webp" width="800"/><span aria-hidden="true" class="demo-play"><img alt="" height="24" src="assets/icons/play.svg" width="24"/></span></button><p class="media-type" data-i18n-source='{"text:0":"动画演示"}'>Animated demo</p><h5 data-i18n-source='{"text:0":"可见光与红外巡检"}'>Visible-light and infrared inspection</h5><p data-i18n-source='{"text:0":"巡航拍摄中的可见光、红外画面与目标检测。"}'>Visible-light and infrared footage with object detection during flight.</p></article>
-<article class="demo-card"><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open facility-motion-trigger" data-description="Inspection task configuration and detection results." data-i18n-source='{"data-description":"巡检平台的检测任务配置与结果展示。","data-title":"输电线路缺陷检测"}' data-src="assets/facilities/research/defect-detection.webp" data-title="Power line defect detection" type="button"><img alt="Power line defect detection" class="demo-poster" data-i18n-source='{"alt":"输电线路缺陷检测"}' decoding="async" height="450" loading="lazy" src="assets/facilities/research/defect-detection-poster.webp" width="800"/><span aria-hidden="true" class="demo-play"><img alt="" height="24" src="assets/icons/play.svg" width="24"/></span></button><p class="media-type" data-i18n-source='{"text:0":"动画演示"}'>Animated demo</p><h5 data-i18n-source='{"text:0":"输电线路缺陷检测"}'>Power line defect detection</h5><p data-i18n-source='{"text:0":"巡检平台的检测任务配置与结果展示。"}'>Inspection task configuration and detection results.</p></article>
-<article class="demo-card"><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open facility-motion-trigger" data-description="Detection summaries, charts and visual analysis." data-i18n-source='{"data-description":"检测数据汇总、图表统计与可视化分析。","data-title":"检测统计与可视化"}' data-src="assets/facilities/research/inspection-statistics.webp" data-title="Detection statistics &amp; visualization" type="button"><img alt="Detection statistics &amp; visualization" class="demo-poster" data-i18n-source='{"alt":"检测统计与可视化"}' decoding="async" height="450" loading="lazy" src="assets/facilities/research/inspection-statistics-poster.webp" width="800"/><span aria-hidden="true" class="demo-play"><img alt="" height="24" src="assets/icons/play.svg" width="24"/></span></button><p class="media-type" data-i18n-source='{"text:0":"动画演示"}'>Animated demo</p><h5 data-i18n-source='{"text:0":"检测统计与可视化"}'>Detection statistics &amp; visualization</h5><p data-i18n-source='{"text:0":"检测数据汇总、图表统计与可视化分析。"}'>Detection summaries, charts and visual analysis.</p></article>
-<article class="demo-card"><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open facility-motion-trigger" data-description="Detection results, map views and conversational interaction." data-i18n-source='{"data-description":"结合检测结果、地图展示与对话交互。","data-title":"巡检 AI 助手"}' data-src="assets/facilities/research/inspection-assistant.webp" data-title="AI inspection assistant" type="button"><img alt="AI inspection assistant" class="demo-poster" data-i18n-source='{"alt":"巡检 AI 助手"}' decoding="async" height="450" loading="lazy" src="assets/facilities/research/inspection-assistant-poster.webp" width="800"/><span aria-hidden="true" class="demo-play"><img alt="" height="24" src="assets/icons/play.svg" width="24"/></span></button><p class="media-type" data-i18n-source='{"text:0":"动画演示"}'>Animated demo</p><h5 data-i18n-source='{"text:0":"巡检 AI 助手"}'>AI inspection assistant</h5><p data-i18n-source='{"text:0":"结合检测结果、地图展示与对话交互。"}'>Detection results, map views and conversational interaction.</p></article>
-<article class="demo-card"><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open facility-motion-trigger" data-description="Power line inspection reports generated from detection data." data-i18n-source='{"data-description":"基于检测数据生成线路巡检分析报告。","data-title":"AI 检测报告"}' data-src="assets/facilities/research/inspection-report.webp" data-title="AI inspection report" type="button"><img alt="AI inspection report" class="demo-poster" data-i18n-source='{"alt":"AI 检测报告"}' decoding="async" height="450" loading="lazy" src="assets/facilities/research/inspection-report-poster.webp" width="800"/><span aria-hidden="true" class="demo-play"><img alt="" height="24" src="assets/icons/play.svg" width="24"/></span></button><p class="media-type" data-i18n-source='{"text:0":"动画演示"}'>Animated demo</p><h5 data-i18n-source='{"text:0":"AI 检测报告"}'>AI inspection report</h5><p data-i18n-source='{"text:0":"基于检测数据生成线路巡检分析报告。"}'>Power line inspection reports generated from detection data.</p></article>
-</div>
-<p class="context-links"><a data-i18n-source='{"text:0":"相关实验条件"}' href="#facility-gimbal">Related facilities</a><a data-i18n-source='{"text:0":"合作与交流"}' href="#exchanges">Collaboration</a></p></div></details></section><section aria-labelledby="facility-computing" class="facility-section facility-major facility-major--simulation"><h3 class="facility-major-title"><span class="facility-number" data-i18n-skip="">04</span><span data-i18n-source='{"text:0":"计算与仿真"}' data-section-anchor="" id="facility-computing" tabindex="-1">Computing &amp; Simulation</span></h3><div class="facility-simulation-grid"><figure class="evidence-figure"><button aria-controls="lightbox" aria-haspopup="dialog" class="image-open" data-i18n-source='{"data-title":"空地协同任务的三维仿真界面与室内实物场景"}' data-title="3D simulation, swarm monitoring and physical testing" type="button"><img alt="3D simulation, swarm monitoring and physical testing" data-i18n-source='{"alt":"空地协同任务的三维仿真界面与室内实物场景"}' decoding="async" height="540" loading="lazy" src="assets/platforms/air-ground-hybrid-clean.webp" width="960"/></button><figcaption data-i18n-source='{"text:0":"空地协同任务的三维仿真界面与室内实物场景"}'>3D simulation, swarm monitoring and physical testing</figcaption></figure><div class="facility-simulation-copy"><h4 data-i18n-source='{"text:0":"仿真与真机软件"}' data-section-anchor="" id="facility-software" tabindex="-1">Simulation &amp; Robot Software</h4><div class="simulation-states"><article class="simulation-existing">
-<h4 data-i18n-source='{"text:0":"已有基础"}'>Existing capabilities</h4>
-<p data-i18n-source='{"text:0":"天机平台支持基于 Unreal 场景与容器化服务的数百智能体仿真。团队已有 MARL 追逐、导航真机实验，以及机械臂示教、策略训练与实机测试经验。"}'>The Tianji platform supports simulations with hundreds of agents using Unreal scenes and containerized services. Existing experiments cover MARL pursuit, robot navigation, manipulation demonstrations, policy training and real-robot testing.</p>
-</article><details class="simulation-planned"><summary><h4 data-i18n-source='{"text:0":"建设中"}'>In development</h4></summary>
-
-<p data-i18n-source='{"text:0":"Harness 统一异构平台的高层任务、命令与状态接口，并适配底盘和四足 SDK。首期从 1 车 + 1 狗的协作语言导航任务起步，后续扩展无人机。"}'>Harness is being developed to unify high-level tasks, commands and status across heterogeneous platforms through chassis and quadruped SDK adapters. The initial target is collaborative language-guided navigation with one vehicle and one quadruped, followed by UAV integration.</p>
-<p data-i18n-source='{"text:0":"Isaac Sim / Isaac Lab 链路处于建设阶段，覆盖建模、统一观测、协作策略训练、扰动验证、ROS 2 真机部署和评测反馈；复用平台成熟的底层控制器。"}'>The Isaac Sim / Isaac Lab pipeline is under development, spanning modeling, unified observations, collaborative policy training, robustness validation, ROS 2 deployment and evaluation feedback, while reusing established low-level controllers.</p>
-</details></div><p class="context-links facility-intro"><a data-i18n-source='{"text:0":"查看实验演示"}' href="#facility-video-coordination">View demonstrations</a><a data-i18n-source='{"text:0":"研究"}' href="#directions">Research</a></p></div></div><details class="facility-background facility-scenarios"><summary><h4 data-i18n-source='{"text:0":"场景与合作任务"}' data-section-anchor="" id="facility-tasks" tabindex="-1">Scenarios &amp; Collaborative Tasks</h4></summary>
-
-<p data-i18n-source='{"text:0":"已有方法包括知识增强视觉问答、三维目标检测、语言导航与多智能体学习。后续合作面向协同感知、主动探索、跨区域巡检、移动操作及长时序协作，具体任务与评测方案共同定义。"}'>Existing methods include knowledge-enhanced visual question answering, 3D object detection, language-guided navigation and multi-agent learning. Future collaboration targets collaborative perception, active exploration, cross-region inspection, mobile manipulation and long-horizon coordination, with jointly defined tasks and evaluation.</p>
-</details></section></div>
-</section>
-<section aria-labelledby="exchanges-title" class="section" id="exchanges">
+<section aria-labelledby="facilities-title" class="section facilities-refined" id="resources" hidden><div class="container"><header class="section-head"><h2 id="facilities-title" data-i18n-source="{&quot;text:0&quot;:&quot;科研条件&quot;}">Facilities</h2><p data-i18n-source="{&quot;text:0&quot;:&quot;从场地、机器人、专用设备与仿真环境了解实验条件；北航平台与合作团队资源分别标注。&quot;}">Explore experimental spaces, robots, specialized equipment and simulation environments, with Beihang and collaborating-team resources identified separately.</p></header><div class="facility-entry-grid"><article class="facility-entry-card"><img src="assets/facilities/beihang-sandbox.webp" alt="Beihang urban sandbox" loading="lazy"/><div class="facility-entry-copy"><h3 data-i18n-source='{"text:0":"实验场地"}'>Experimental Spaces</h3><p data-i18n-source='{"text:0":"面向无人机、地面机器人与多智能体任务的室内外实验环境。"}'>Explore adaptable indoor and outdoor test environments for aerial, ground and multi-robot experiments.</p><a class="facility-details-link" href="facilities/spaces.html" data-i18n-source='{"text:0":"详情"}'>Details</a></div></article><article class="facility-entry-card"><img src="assets/platforms/multi-agent-control.webp" alt="Multi-agent Cooperative Control Platform" loading="lazy"/><div class="facility-entry-copy"><h3 data-i18n-source='{"text:0":"机器人平台"}'>Robotic Platforms</h3><p data-i18n-source='{"text:0":"支持空中、地面、四足与移动操作研究的机器人平台。"}'>Browse aerial, mobile, quadruped and manipulation platforms used across our experiments.</p><a class="facility-details-link" href="facilities/platforms.html" data-i18n-source='{"text:0":"详情"}'>Details</a></div></article><article class="facility-entry-card"><img src="assets/facilities/research/carla-cockpit.webp" alt="CARLA three-screen cockpit" loading="lazy"/><div class="facility-entry-copy"><h3 data-i18n-source='{"text:0":"专用实验设备"}'>Specialized Equipment</h3><p data-i18n-source='{"text:0":"支撑感知、人因研究与巡检任务的专用设备。"}'>See the sensing, human-factors and inspection equipment supporting our research.</p><a class="facility-details-link" href="facilities/equipment.html" data-i18n-source='{"text:0":"详情"}'>Details</a></div></article><article class="facility-entry-card"><img src="assets/platforms/air-ground-hybrid-clean.webp" alt="3D simulation, swarm monitoring and physical testing" loading="lazy"/><div class="facility-entry-copy"><h3 data-i18n-source='{"text:0":"计算与仿真"}'>Computing & Simulation</h3><p data-i18n-source='{"text:0":"覆盖多智能体仿真、计算资源与虚实结合实验。"}'>Explore simulation software, computing resources and sim-to-real workflows.</p><a class="facility-details-link" href="facilities/simulation.html" data-i18n-source='{"text:0":"详情"}'>Details</a></div></article></div></div></section>
+<section aria-labelledby="exchanges-title" class="section" id="exchanges" hidden>
 <div class="container">
 <div class="section-head">
 <div>
