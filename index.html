@@ -38,13 +38,13 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ResearchOrganization", "name": "ADMIRE Research Group", "alternateName": ["ADMIRE", "Adaptive Distributed Multi-agent Intelligence via Recursive Evolution", "ADMIRE 课题组"], "url": "https://admirelab.github.io/", "logo": "https://admirelab.github.io/assets/icons/admire-mark-180.png", "description": "The ADMIRE Research Group at Beihang University studies adaptive multi-agent systems across software, embodied intelligence and scientific discovery.", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "Beihang University", "alternateName": "北京航空航天大学", "url": "https://ev.buaa.edu.cn/"}}</script>
-<link href="assets/site.css?v=20261201-sleepy-bot-v3" rel="stylesheet"/>
+<link href="assets/site.css?v=20261201-about-text-spacing-v2" rel="stylesheet"/>
 <link href="assets/facilities.css?v=20261201-facilities-demo-gap" rel="stylesheet"/>
 <link href="assets/facilities-research.css?v=20261120-facilities-only" rel="stylesheet"/>
 <script defer="" src="assets/i18n/catalog.js?v=20261201-robot-companion"></script>
 <script defer="" src="assets/facilities-i18n.js?v=20261201-facility-details"></script>
 <script defer="" src="assets/facilities-research-i18n.js?v=20261119-ppt"></script>
-<script defer="" src="assets/site.js?v=20261201-robot-companion"></script>
+<script defer="" src="assets/site.js?v=20261201-research-modal-clean-v3"></script>
 <script defer="" src="assets/i18n.js?v=20261120-english-source"></script>
 <script defer="" src="assets/robot-companion.js?v=20261201-sleepy-bot-v3"></script>
 <script defer="" src="assets/project-demos.js?v=20261120-media"></script>
@@ -197,18 +197,27 @@
 </section>
 <section aria-labelledby="lab-title" class="section" id="lab" hidden>
 <div class="container">
-<div class="section-head">
+<div class="section-head section-head--mission">
+<h2 id="lab-title" data-i18n-source="{&quot;text:0&quot;:&quot;我们的使命&quot;}">Our Mission</h2>
+<p class="lead" data-i18n-source="{&quot;text:0&quot;:&quot;面向复杂环境中的自适应智能体群体，研究记忆、学习、推理、协作与持续演化。&quot;}">We study adaptive agent collectives in complex environments, with a focus on memory, learning, reasoning, cooperation and continual evolution.</p>
+</div>
+<div class="lab-overview-frame">
+<div aria-labelledby="profile-platform-title" class="profile-block">
 <div>
-<h2 id="lab-title" data-i18n-source="{&quot;text:0&quot;:&quot;关于&quot;}">About</h2>
+<h3 class="profile-platform-name" id="profile-platform-title" data-i18n-source="{&quot;text:0&quot;:&quot;复杂关键软件环境全国重点实验室&quot;}">State Key Lab of Complex and Critical Software Environment</h3>
 </div>
-<p class="lead" data-i18n-source="{&quot;text:0&quot;:&quot;ADMIRE 课题组依托北京航空航天大学复杂关键软件环境全国重点实验室开展研究。&quot;}">ADMIRE is based at Beihang University’s State Key Laboratory of Complex and Critical Software Environment.</p>
+<div class="profile-copy">
+<p data-i18n-source="{&quot;text:0&quot;:&quot;实验室面向国家重大需求，以支撑大型复杂装备和空天地实时系统的复杂关键软件为研究对象，围绕开发效率、质量保障与持续演化等关键问题开展研究。&quot;}">Addressing major national needs, the laboratory studies critical software for large complex equipment and space–air–ground real-time systems, focusing on development efficiency, quality assurance and continual evolution.</p>
+<p data-i18n-source="{&quot;text:0&quot;:&quot;重点研究方向包括：复杂系统机理及软件理论、群体智能与群体软件工程、软件可信保障与质量评估、软件运行支撑与持续演化。&quot;}">Research spans complex-system mechanisms and software theory, collective intelligence and collective software engineering, software trustworthiness and quality assessment, and runtime support and continual evolution.</p>
+<p data-i18n-source="{&quot;text:0&quot;:&quot;实验室还致力于构建贯通建模理解、构造开发、质量保障与运行演化的软件基础环境，持续提升开发效率、软件质量与系统适应能力。&quot;}">The laboratory also develops an integrated software environment spanning system modeling, construction, quality assurance and runtime evolution, with a focus on development efficiency, software quality and system adaptability.</p>
 </div>
-<section aria-labelledby="directions-title" class="lab-research" data-section-anchor="" id="directions" tabindex="-1">
-<div class="container directions-frame">
-<header class="section-head">
+
+</div>
+<div class="container directions-frame"><div class="directions-intro" id="directions" data-section-anchor tabindex="-1"><header class="section-head">
 <h3 id="directions-title" data-i18n-source="{&quot;text:0&quot;:&quot;课题组研究方向&quot;}">Research Areas</h3>
 <p class="lead" data-i18n-source="{&quot;text:0&quot;:&quot;课题组以软件空间的 RSI 基座与治理为底座，贯通物理／具身空间和科学发现空间，形成面向复杂环境的自适应智能体群体关键技术与系统框架。&quot;}">Built on the RSI foundation and governance of the software space, the group connects the physical/embodied and scientific-discovery spaces, developing key technologies and system frameworks for adaptive agent collectives in complex environments.</p>
-</header>
+</header></div></div>
+</div>
 <div aria-labelledby="directions-title" class="direction-list" role="group" tabindex="0">
 <article class="direction-card">
 <h4><span data-i18n-source="{&quot;text:0&quot;:&quot;软件空间&quot;}">Software</span> <span class="direction-topic" data-i18n-source="{&quot;text:0&quot;:&quot;群体智能体的基座与治理&quot;}">Foundation and governance for agent collectives</span></h4>
@@ -288,31 +297,6 @@
 </div>
 </div>
 </article>
-</div>
-</div>
-</section>
-<div aria-labelledby="profile-platform-title" class="profile-block">
-<div>
-<h3 class="profile-platform-name" id="profile-platform-title" data-i18n-source="{&quot;text:0&quot;:&quot;复杂关键软件环境全国重点实验室&quot;}">State Key Lab of Complex and Critical Software Environment</h3>
-</div>
-<div class="profile-copy">
-<p data-i18n-source="{&quot;text:0&quot;:&quot;实验室面向国家重大需求，以支撑大型复杂装备和空天地实时系统的复杂关键软件为研究对象，围绕开发效率、质量保障与持续演化等关键问题开展研究。&quot;}">Addressing major national needs, the laboratory studies critical software for large complex equipment and space–air–ground real-time systems, focusing on development efficiency, quality assurance and continual evolution.</p>
-<p data-i18n-source="{&quot;text:0&quot;:&quot;重点研究方向包括：复杂系统机理及软件理论、群体智能与群体软件工程、软件可信保障与质量评估、软件运行支撑与持续演化。&quot;}">Research spans complex-system mechanisms and software theory, collective intelligence and collective software engineering, software trustworthiness and quality assessment, and runtime support and continual evolution.</p>
-</div>
-<div aria-label="National laboratory · Research scope / National laboratory · Key tasks" class="platform-gallery" data-i18n-source="{&quot;aria-label&quot;:&quot;全国重点实验室研究对象与重点任务&quot;}">
-<figure class="platform-figure">
-<button aria-controls="lightbox" aria-haspopup="dialog" aria-label="Enlarge: National laboratory · Research scope" class="image-open platform-visual" data-description="Addressing major national needs, the laboratory studies critical software for large complex equipment and space–air–ground real-time systems, focusing on development efficiency, quality assurance and continual evolution. Figure from the laboratory introduction." data-title="State Key Laboratory of Complex and Critical Software Environment · Critical software for complex systems" type="button" data-i18n-source="{&quot;aria-label&quot;:&quot;放大查看全国重点实验室研究对象图&quot;,&quot;data-description&quot;:&quot;全国重点实验室以支撑大型复杂装备和空天地实时系统的复杂关键软件为研究对象。图示摘自实验室介绍材料。&quot;,&quot;data-title&quot;:&quot;复杂关键软件环境全国重点实验室 · 研究对象&quot;}">
-<img alt="Critical software is the operational core and infrastructure of complex equipment and space–air–ground real-time systems, linking resources, functions, safety and trustworthiness." data-figure-original-language="zh" data-localized-figure="platform-research-object" decoding="async" height="900" loading="lazy" src="assets/i18n/figures/platform-research-object.en.webp" width="1600" data-figure-original="assets/images/platform-research-object.webp" data-i18n-source="{&quot;alt&quot;:&quot;复杂关键软件支撑大型复杂装备和空天地实时系统，涵盖资源接入、实时调度、接口定义、功能实现、安全关键与可信保障&quot;}"/>
-</button>
-<figcaption><span class="caption-kicker" data-i18n-source="{&quot;text:0&quot;:&quot;全国重点实验室 · 研究对象&quot;}">National laboratory · Research scope</span><h4 data-i18n-source="{&quot;text:0&quot;:&quot;支撑复杂系统的关键软件&quot;}">Critical software for complex systems</h4><p data-i18n-source="{&quot;text:0&quot;:&quot;复杂关键软件是大型复杂装备与空天地实时系统的运行中枢和基础设施，连接资源、功能与安全可信保障。&quot;}">Critical software is the operational core and infrastructure of complex equipment and space–air–ground real-time systems, linking resources, functions, safety and trustworthiness.</p></figcaption>
-</figure>
-<figure class="platform-figure">
-<button aria-controls="lightbox" aria-haspopup="dialog" aria-label="Enlarge: National laboratory · Key tasks" class="image-open platform-visual" data-description="Connecting modeling, development, quality assurance and runtime evolution across the software lifecycle to improve efficiency, quality and continual adaptability. Figure from the laboratory introduction." data-title="State Key Laboratory of Complex and Critical Software Environment · An integrated development and runtime environment" type="button" data-i18n-source="{&quot;aria-label&quot;:&quot;放大查看全国重点实验室重点任务图&quot;,&quot;data-description&quot;:&quot;全国重点实验室围绕国家重大需求，建设开发运行一体化软件基础环境，关注开发效率、质量保障与持续演化。图示摘自实验室介绍材料。&quot;,&quot;data-title&quot;:&quot;复杂关键软件环境全国重点实验室 · 重点任务&quot;}">
-<img alt="An integrated development and runtime environment / Research spans complex-system mechanisms and software theory, collective intelligence and collective software engineering, software trustworthiness and quality assessment, and runtime support and continual evolution." data-figure-original-language="zh" data-localized-figure="platform-key-tasks" decoding="async" height="900" loading="lazy" src="assets/i18n/figures/platform-key-tasks.en.webp" width="1600" data-figure-original="assets/images/platform-key-tasks.webp" data-i18n-source="{&quot;alt&quot;:&quot;全国重点实验室重点任务涵盖大型复杂装备、空天地实时系统和开发运行一体化软件基础环境，围绕四个研究方向解决三类关键问题&quot;}"/>
-</button>
-<figcaption><span class="caption-kicker" data-i18n-source="{&quot;text:0&quot;:&quot;全国重点实验室 · 重点任务&quot;}">National laboratory · Key tasks</span><h4 data-i18n-source="{&quot;text:0&quot;:&quot;开发运行一体化的软件基础环境&quot;}">An integrated development and runtime environment</h4><p data-i18n-source="{&quot;text:0&quot;:&quot;围绕开发效率、质量保障与持续演化，贯通建模理解、构造开发、质量保障和运行演化，支撑复杂关键软件全生命周期。&quot;}">Connecting modeling, development, quality assurance and runtime evolution across the software lifecycle to improve efficiency, quality and continual adaptability.</p></figcaption>
-</figure>
-</div>
 </div>
 </div>
 </section>
