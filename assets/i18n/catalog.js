@@ -483,3 +483,129 @@ window.ADMIRE_CATALOG.push(...[
     "Una plataforma robótica humanoide para la investigación en inteligencia corporizada."
   ]
 ]);
+
+// Academic exchange and seminar updates, December 2026.
+window.ADMIRE_CATALOG.push(...[
+  [
+    "NeurIPS 2026 学术交流",
+    "NeurIPS 2026 conference visit",
+    "Participation à NeurIPS 2026",
+    "Teilnahme an der NeurIPS 2026",
+    "Participación en NeurIPS 2026"
+  ],
+  [
+    "2026 年 12 月，彭天豪赴澳大利亚悉尼参加第 40 届神经信息处理系统大会（NeurIPS 2026），与机器学习研究社区开展学术交流。",
+    "In December 2026, Tianhao Peng attended the 40th Conference on Neural Information Processing Systems (NeurIPS 2026) in Sydney, Australia, for academic exchange with the machine learning community.",
+    "En décembre 2026, Tianhao Peng a participé à la 40e conférence sur les systèmes de traitement de l’information neuronale (NeurIPS 2026) à Sydney, en Australie, pour des échanges avec la communauté de l’apprentissage automatique.",
+    "Im Dezember 2026 nahm Tianhao Peng an der 40. Konferenz über neuronale Informationsverarbeitungssysteme (NeurIPS 2026) in Sydney, Australien, teil und tauschte sich mit der Forschungsgemeinschaft zum maschinellen Lernen aus.",
+    "En diciembre de 2026, Tianhao Peng asistió a la 40. Conferencia sobre Sistemas de Procesamiento de Información Neuronal (NeurIPS 2026) en Sídney, Australia, para intercambiar ideas con la comunidad de aprendizaje automático."
+  ],
+  [
+    "ADMIRE 前沿学术沙龙 · 第 1 期：涂荣成谈视频扩散模型推理加速",
+    "ADMIRE Frontier Academic Salon #1 · Rong-Cheng Tu on accelerating video diffusion",
+    "Salon scientifique ADMIRE nº 1 · Rong-Cheng Tu sur l’accélération de la diffusion vidéo",
+    "ADMIRE Forschungssalon Nr. 1 · Rong-Cheng Tu zur Beschleunigung der Videodiffusion",
+    "Salón académico ADMIRE n.º 1 · Rong-Cheng Tu sobre la aceleración de la difusión de vídeo"
+  ],
+  [
+    "南洋理工大学涂荣成博士在首期 ADMIRE 前沿学术沙龙中介绍了 AsymRnR 与 VORTA，讨论如何通过非对称 Token 压缩和稀疏注意力路由，在保留关键时空联系的同时降低视频生成的计算开销。",
+    "Dr. Rong-Cheng Tu (NTU) introduced AsymRnR and VORTA in the first ADMIRE Frontier Academic Salon. His talk explored asymmetric token compression and sparse attention routing to reduce video-generation cost while preserving important spatial and temporal relationships.",
+    "Le Dr Rong-Cheng Tu (NTU) a présenté AsymRnR et VORTA lors du premier salon scientifique ADMIRE. Son exposé portait sur la compression asymétrique des tokens et le routage d’attention parcimonieuse pour réduire le coût de la génération vidéo tout en préservant les relations spatiales et temporelles importantes.",
+    "Dr. Rong-Cheng Tu (NTU) stellte AsymRnR und VORTA im ersten ADMIRE Forschungssalon vor. Der Vortrag behandelte asymmetrische Token-Kompression und die Steuerung dünn besetzter Aufmerksamkeit, um Videogenerierung effizienter zu machen und wichtige räumliche und zeitliche Beziehungen zu erhalten.",
+    "El Dr. Rong-Cheng Tu (NTU) presentó AsymRnR y VORTA en el primer salón académico ADMIRE. Su charla abordó la compresión asimétrica de tokens y el enrutamiento de atención dispersa para reducir el coste de generación de vídeo y preservar las relaciones espaciales y temporales importantes."
+  ],
+  [
+    "报告详情",
+    "Talk details",
+    "Détails de l’exposé",
+    "Vortragsdetails",
+    "Detalles de la charla"
+  ],
+  [
+    "报告题目：视频扩散模型的推理加速：非对称 Token 压缩与稀疏注意力路由",
+    "Talk: Accelerating Video Diffusion Models: Asymmetric Token Compression and Sparse Attention Routing",
+    "Exposé : Accélérer les modèles de diffusion vidéo par compression asymétrique des tokens et routage d’attention parcimonieuse",
+    "Vortrag: Beschleunigung von Videodiffusionsmodellen durch asymmetrische Token-Kompression und Sparse-Attention-Routing",
+    "Charla: Aceleración de modelos de difusión de vídeo mediante compresión asimétrica de tokens y enrutamiento de atención dispersa"
+  ],
+  [
+    "涂荣成博士现为新加坡南洋理工大学计算与数据科学学院博士后研究员，合作导师为陶大程教授。他于 2023 年获北京理工大学计算机科学与技术博士学位，研究方向包括多模态信息检索、视频生成和大模型推理加速。",
+    "Rong-Cheng Tu is a Research Fellow in the College of Computing and Data Science at Nanyang Technological University, Singapore, working with Prof. Dacheng Tao. He received his PhD in Computer Science and Technology from Beijing Institute of Technology in 2023. His research spans multimodal information retrieval, video generation and foundation-model inference acceleration.",
+    "Rong-Cheng Tu est chercheur postdoctoral au College of Computing and Data Science de la Nanyang Technological University à Singapour, auprès du professeur Dacheng Tao. Il a obtenu son doctorat en informatique au Beijing Institute of Technology en 2023. Ses recherches portent sur la recherche d’information multimodale, la génération vidéo et l’accélération de l’inférence des modèles de fondation.",
+    "Rong-Cheng Tu ist Postdoktorand am College of Computing and Data Science der Nanyang Technological University in Singapur und arbeitet mit Prof. Dacheng Tao. 2023 promovierte er in Informatik am Beijing Institute of Technology. Er forscht zu multimodaler Informationssuche, Videogenerierung und effizienter Inferenz von Basismodellen.",
+    "Rong-Cheng Tu es investigador posdoctoral en el College of Computing and Data Science de Nanyang Technological University, Singapur, donde trabaja con el profesor Dacheng Tao. Obtuvo su doctorado en Informática en Beijing Institute of Technology en 2023. Investiga la recuperación de información multimodal, la generación de vídeo y la aceleración de la inferencia de modelos fundacionales."
+  ],
+  [
+    "高分辨率视频扩散模型需要反复计算大量时空 Token 之间的注意力。AsymRnR 根据网络层、去噪阶段及查询与键值的不同敏感性，自适应压缩冗余 Token。VORTA 则区分注意力头对局部纹理与远距离帧间联系的不同需求，自适应选择稀疏注意力路径。两项工作共同探索如何保留关键时空信息并缩短生成时间。",
+    "High-resolution video diffusion repeatedly computes attention over long sequences of spatial and temporal tokens. AsymRnR adapts token reduction to network layers, denoising stages, and the different sensitivities of queries and keys/values. VORTA routes attention according to each head’s need for local detail or long-range relationships across frames. Both methods aim to shorten generation time while retaining the information needed for coherent videos.",
+    "La diffusion vidéo haute résolution recalcule l’attention sur de longues séquences de tokens spatiaux et temporels. AsymRnR adapte leur réduction aux couches, aux étapes de débruitage et aux sensibilités différentes des requêtes et des clés/valeurs. VORTA choisit les chemins d’attention selon les besoins de chaque tête en détails locaux ou en relations entre images éloignées. Ces méthodes visent à accélérer la génération tout en préservant la cohérence des vidéos.",
+    "Hochauflösende Videodiffusion berechnet wiederholt Aufmerksamkeit über lange Folgen räumlicher und zeitlicher Tokens. AsymRnR passt die Token-Reduktion an Netzwerkschichten, Entrauschungsschritte und die unterschiedliche Empfindlichkeit von Queries und Keys/Values an. VORTA steuert die Aufmerksamkeit je nach Bedarf an lokalen Details oder Beziehungen zwischen weit auseinanderliegenden Frames. Beide Ansätze sollen die Generierung beschleunigen und die Videokohärenz erhalten.",
+    "La difusión de vídeo de alta resolución calcula repetidamente la atención sobre largas secuencias de tokens espaciales y temporales. AsymRnR adapta la reducción de tokens a las capas, las etapas de eliminación de ruido y la distinta sensibilidad de las consultas y las claves/valores. VORTA selecciona rutas de atención según la necesidad de detalle local o relaciones entre fotogramas distantes. Ambos métodos buscan acelerar la generación y mantener la coherencia del vídeo."
+  ],
+  [
+    "时间：2026 年 11 月 27 日 14:00–15:00（北京时间）。14:00–14:40 主题报告，14:40–15:00 自由提问与交流；通过腾讯会议线上举行。",
+    "November 27, 2026 · 14:00–15:00 Beijing time (UTC+8). Talk: 14:00–14:40; questions and discussion: 14:40–15:00. Held online via Tencent Meeting.",
+    "27 novembre 2026 · 14 h–15 h, heure de Pékin (UTC+8). Exposé : 14 h–14 h 40 ; questions et discussion : 14 h 40–15 h. Rencontre en ligne sur Tencent Meeting.",
+    "27. November 2026 · 14:00–15:00 Uhr Pekinger Zeit (UTC+8). Vortrag: 14:00–14:40 Uhr; Fragen und Diskussion: 14:40–15:00 Uhr. Online über Tencent Meeting.",
+    "27 de noviembre de 2026 · 14:00–15:00, hora de Pekín (UTC+8). Charla: 14:00–14:40; preguntas y debate: 14:40–15:00. Celebrado en línea mediante Tencent Meeting."
+  ],
+  [
+    "彭天豪在悉尼参加 NeurIPS 2026 的参会照片",
+    "Tianhao Peng’s NeurIPS 2026 visit in Sydney",
+    "Participation de Tianhao Peng à NeurIPS 2026 à Sydney",
+    "Tianhao Pengs Teilnahme an der NeurIPS 2026 in Sydney",
+    "Participación de Tianhao Peng en NeurIPS 2026 en Sídney"
+  ],
+  [
+    "机器学习与基础模型",
+    "Machine learning & foundation models",
+    "Apprentissage automatique et modèles de fondation",
+    "Maschinelles Lernen und Basismodelle",
+    "Aprendizaje automático y modelos fundacionales"
+  ],
+  [
+    "放大查看 NeurIPS 2026 悉尼参会照片",
+    "Enlarge: NeurIPS 2026 conference photos in Sydney",
+    "Agrandir les photos de NeurIPS 2026 à Sydney",
+    "Fotos der NeurIPS 2026 in Sydney vergrößern",
+    "Ampliar las fotos de NeurIPS 2026 en Sídney"
+  ],
+  [
+    "NeurIPS 2026 悉尼参会照片",
+    "NeurIPS 2026 · Conference photos in Sydney",
+    "NeurIPS 2026 · Photos de la conférence à Sydney",
+    "NeurIPS 2026 · Konferenzfotos aus Sydney",
+    "NeurIPS 2026 · Fotos de la conferencia en Sídney"
+  ],
+  [
+    "交流主题",
+    "Exchange topics",
+    "Thèmes des échanges",
+    "Austauschthemen",
+    "Temas de intercambio"
+  ]
+]);
+
+window.ADMIRE_CATALOG.push(...[
+  [
+    "课题组最新论文与预印本",
+    "New publications and preprints from ADMIRE",
+    "Nouvelles publications et prépublications d’ADMIRE",
+    "Neue Publikationen und Preprints von ADMIRE",
+    "Nuevas publicaciones y prepublicaciones de ADMIRE"
+  ],
+  [
+    "悉尼 NeurIPS 2026 学术交流",
+    "Academic exchange at NeurIPS 2026 in Sydney",
+    "Échanges scientifiques à NeurIPS 2026 à Sydney",
+    "Wissenschaftlicher Austausch bei NeurIPS 2026 in Sydney",
+    "Intercambio académico en NeurIPS 2026 en Sídney"
+  ],
+  [
+    "首期前沿学术沙龙：涂荣成谈视频扩散推理加速",
+    "Frontier Academic Salon #1: Rong-Cheng Tu on efficient video diffusion",
+    "Salon scientifique nº 1 : Rong-Cheng Tu sur la diffusion vidéo efficace",
+    "Forschungssalon Nr. 1: Rong-Cheng Tu über effiziente Videodiffusion",
+    "Salón académico n.º 1: Rong-Cheng Tu sobre difusión de vídeo eficiente"
+  ]
+]);
