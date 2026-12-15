@@ -357,8 +357,8 @@
   paperList.append(...papers.map(({ row }) => row));
 
   const newsList = document.getElementById('home-news-list');
-  // Conference entries sort by their first day.
-  const newsEntries = [...newsList.querySelectorAll(':scope > .home-exchange')].map(entry => ({
+  // Static events and seminars share the publication timeline; date ranges use their first day.
+  const newsEntries = [...newsList.querySelectorAll(':scope > .home-news')].map(entry => ({
     entry,
     date: entry.querySelector('time').dateTime
   }));

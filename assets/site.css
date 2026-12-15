@@ -1048,3 +1048,12 @@ body { font-size: 16px; }
 @media (prefers-reduced-motion: reduce) {
   .home-about-grid--reveal .home-about-card { opacity: 1; transform: none; transition: none; will-change: auto; }
 }
+
+/* Compact event details and the supplied NeurIPS photo collage. */
+.home-seminar-details { margin-top: 9px; }
+.home-seminar-details > summary { width: fit-content; cursor: pointer; color: var(--blue-ink); font-size: 13px; }
+.home-seminar-details > p { margin-top: 10px; line-height: 1.6; }
+.exchange-cover--neurips { object-fit: contain; background: var(--ice); }
+
+.home-latest-grid .home-news-mark { object-fit: contain; padding: 28px; background: var(--ice); }
+.home-latest-grid .home-news-collage { object-fit: contain; background: var(--ice); }
