@@ -23,6 +23,15 @@
     return `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
   }
 
+  function weekKey(key) {
+    const date = new Date(`${key}T00:00:00Z`);
+    date.setUTCDate(date.getUTCDate() - (date.getUTCDay() + 6) % 7);
+    return dateKey(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate());
+  }
+
+  // Include bookings outside the displayed months so boundary weeks stay locked.
+  const bookedWeeks = new Set(Object.keys(bookings).map(weekKey));
+
   function render() {
     const parts = Object.fromEntries(beijing.formatToParts(new Date()).map(part => [part.type, part.value]));
     const today = `${parts.year}-${parts.month}-${parts.day}`;
@@ -64,10 +73,12 @@
         }
         const key = dateKey(year, month, day);
         const eligible = slot % 7 === 3 || slot % 7 === 4;
-        const booking = eligible ? bookings[key] : null;
+        const booking = bookings[key];
+        const unavailable = !booking && bookedWeeks.has(weekKey(key));
         const past = key < today;
-        const state = past ? 'past' : eligible ? (booking ? 'booked' : 'available') : 'closed';
+        const state = past ? 'past' : booking ? 'booked' : unavailable ? 'unavailable' : eligible ? 'available' : 'closed';
         cell.className = `schedule-day schedule-day--${state}`;
+        if (unavailable) cell.classList.add('schedule-day--unavailable');
         cell.dataset.date = key;
         const label = document.createElement('time');
         label.dateTime = key;
@@ -86,11 +97,14 @@
           }
           link.setAttribute('aria-label', `${booking.name} — Google Scholar`);
           status.append(link);
+        } else if (unavailable) {
+          status.textContent = 'Unavailable';
         } else if (state === 'available') {
           status.textContent = 'Available';
         }
         cell.append(status);
-        cell.setAttribute('aria-label', `${key}: ${past ? 'Past date' : eligible ? (booking ? `Booked by ${booking.name}` : 'Available') : 'No appointments'}`);
+        const description = booking ? `Booked by ${booking.name}` : unavailable ? 'Unavailable: another talk is scheduled this week' : past ? 'Past date' : eligible ? 'Available' : 'No appointments';
+        cell.setAttribute('aria-label', `${key}: ${description}`);
         if (key === today) {
           label.setAttribute('aria-current', 'date');
           cell.classList.add('schedule-day--today');

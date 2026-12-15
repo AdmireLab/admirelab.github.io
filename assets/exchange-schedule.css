@@ -23,6 +23,8 @@
 .schedule-day--available { background: #e2f4e9; border-color: #bbdfcc; color: #216543; }
 .schedule-day--booked { background: #deebff; border-color: #a9c8f0; color: #23558c; }
 .schedule-day--past { background: #e9ecf0; color: #9099a7; }
+.schedule-day--unavailable { background: #eef1f5; border-color: #dce3eb; color: #788596; }
+.schedule-day--unavailable .schedule-status { font-size: 10px; hyphens: auto; }
 .schedule-day--today { border: 2px solid #315d89; padding: 6px 4px !important; }
 .schedule-day time { display: block; line-height: 1.3; }
 .schedule-status { display: block; margin-top: 7px; font-size: 12px; font-weight: 500; line-height: 1.3; overflow-wrap: anywhere; }
@@ -30,6 +32,7 @@
 .schedule-status a:focus-visible { outline: 2px solid #245ba2; outline-offset: 3px; }
 .schedule-day--past .schedule-status a { color: #7b8593; }
 .schedule-note { margin: 16px 0 0; font-size: 14px; color: #718097; }
+.exchange-schedule > .schedule-note:not(#schedule-today) { margin: 0 0 20px; }
 @media (max-width: 760px) {
   .schedule-head { flex-direction: column; gap: 12px; }
   .schedule-months { grid-template-columns: 1fr; gap: 18px; }
